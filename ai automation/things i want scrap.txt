@@ -1,0 +1,8 @@
+ai search - https://www.youtube.com/@theAIsearch
+
+ what the sources he use to create content
+
+https://artificialanalysis.ai/models - for checking performance
+ mostly talks about new model releases and small updates from the model improvement,
+uses their website to scrap the data of new models and updates.
+uses higging face to know new models. 

@@ -1,0 +1,6 @@
+# AI Content Scraper - Dependencies
+# No AI API packages needed - pure data collection
+httpx>=0.27.0
+feedparser>=6.0.11
+beautifulsoup4>=4.12.0
+python-dateutil>=2.9.0

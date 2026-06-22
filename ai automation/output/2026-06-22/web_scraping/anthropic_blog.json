@@ -1,0 +1,19 @@
+{
+  "source": "Anthropic Blog",
+  "url": "https://www.anthropic.com/news",
+  "category": "model_releases",
+  "scraped_at": "2026-06-22T07:28:38.282854+00:00",
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Newsroom",
+      "url": "https://www.anthropic.com/mailto:press@anthropic.com",
+      "source": "Anthropic Blog",
+      "category": "model_releases",
+      "published_date": "Jun 12, 2026",
+      "summary": "The US government has issued an export control directive to suspend all access to Fable 5 and Mythos 5.",
+      "full_text": "NewsroomPress inquirespress@anthropic.comNon-media inquiriesHow to get supportMedia assetsDownload press kitStatement on the US government directive to suspend access to Fable 5 and Mythos 5AnnouncementsJun 12, 2026The US government has issued an export control directive to suspend all access to Fable 5 and Mythos 5.AnnouncementsJun 11, 2026Introducing Claude CorpsWe’re launching Claude Corps, a national fellowship program for people early in their careers who are passionate about extending the benefits of AI to communities across America.PolicyJun 10, 2026Policy on the AI ExponentialAI is advancing at exponential speed, and the policymaking process was built for a slower world. We’re sharing policy proposals to prepare our institutions for AI progress.AnnouncementsJun 2, 2026Expanding Project GlasswingWe’re extending Project Glasswing to approximately 150 new organizations in more than fifteen countries. ProductMay 28, 2026Introducing Claude Opus 4.8An upgrade to our Opus class of mod",
+      "priority": "high"
+    }
+  ]
+}

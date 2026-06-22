@@ -1,0 +1,1754 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>MIT Technology Review</title>
+	<atom:link href="https://www.technologyreview.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.technologyreview.com</link>
+	<description></description>
+	<lastBuildDate>Fri, 19 Jun 2026 11:37:00 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.4</generator>
+
+<image>
+	<url>https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32</url>
+	<title>MIT Technology Review</title>
+	<link>https://www.technologyreview.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">172986898</site>	<item>
+		<title>The Download: AI bottleneck debates, and BCI trials take off</title>
+		<link>https://www.technologyreview.com/2026/06/19/1139327/the-download-llms-bottleneck-breakthrough-bci-trials-take-off/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 12:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139327</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A startup claims it broke through a bottleneck that’s holding back LLMs AI startup Subquadratic came out of stealth last month with a huge claim: it had solved a mathematical bottleneck&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em><br></p>
+
+
+
+<h3 class="wp-block-heading"><strong>A startup claims it broke through a bottleneck that’s holding back LLMs</strong></h3>
+
+
+
+<p>AI startup Subquadratic came out of stealth last month with a huge claim: it had solved a mathematical bottleneck that had held back large language models for almost a decade.</p>
+
+
+
+<p>The purported breakthrough comes from slashing the number of computations transformers need to carry out to generate answers. The result is a faster and cheaper LLM that uses far less energy than any other model on the market.</p>
+
+
+
+<p>Many experts remained skeptical—but Subquadratic has started to share the receipts. They suggest that their approach might be worth paying attention to.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Here’s how the system works—and why some researchers still aren’t convinced</a>.</p>
+
+
+
+<p><em>—Will Douglas Heaven</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>Brain-computer interface trials are taking off</strong></h3>
+
+
+
+<p><em>—Jessica Hamzelou</em></p>
+
+
+
+<p>This week, I covered <a href="https://www.technologyreview.com/2026/06/15/1138953/man-als-first-power-user-brain-implant-speak-bci/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">the story of Casey Harrell</a>—a man with ALS who is “the first power user” of a brain implant. The device has enabled him to maintain an income, reconnect with friends and family, and read to his daughter. He told me that it’s “nothing short of revolutionary.”&nbsp;</p>
+
+
+
+<p>Over the past couple of years, the number of BCI trial volunteers has soared. This year, China became the first country to approve a BCI for medical use. Advances in technology are allowing engineers to provide more features than ever. BCI research is properly taking off.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2026/06/15/1138953/man-als-first-power-user-brain-implant-speak-bci/?utm_source=the_checkup&amp;utm_medium=email&amp;utm_campaign=the_checkup.unpaid.engagement&amp;utm_content=06-18-26">Find out how the technology is edging from the lab towards the market</a>.<br><br><strong>This </strong><a href="https://www.technologyreview.com/2026/06/19/1139270/brain-computer-interface-trials-are-taking-off/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>story</strong></a><strong> is from The Checkup, our weekly newsletter giving you the inside track on all things biotech. </strong><a href="https://forms.technologyreview.com/newsletters/biotech-the-checkup/?_ga=2.27955388.1879496638.1664182320-160041263.1657781451&amp;mc_cid=a40eac2491&amp;mc_eid=f221407621&amp;utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>Sign up</strong></a><strong> to receive it in your inbox every Thursday.</strong></p>
+
+
+
+<p class="has-medium-font-size"><strong>The must-reads</strong></p>
+
+
+
+<p><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p><strong>1 Amazon workers who backed data center limits may face termination</strong><br>The engineers say they’re under investigation by the company. (<a href="https://www.nytimes.com/2026/06/18/technology/amazon-worker-retaliation-data-center-complaints.html">NYT</a> $)<br><em>+ And could face discipline, including potential termination. </em>(<a href="https://www.theverge.com/ai-artificial-intelligence/952180/amazon-seattle-data-center-moratorium-aecj-disciplinary-action">The Verge</a>)<br>+<em>They had testified at meetings about pausing data centers. </em>(<a href="https://www.cnbc.com/2026/06/18/amazon-engineers-ai-data-center-opposition.html">CNBC</a>)<br><em>+ They’ve filed a joint complaint to Seattle’s Office for Civil Rights. </em>(<a href="https://www.wired.com/story/amazon-workers-under-internal-investigation-after-speaking-out-about-data-centers/">Wired</a> $)<br><br><strong>2 A new fossil discovery has rewritten 150 years of evolutionary theory</strong><br>It suggests early land vertebrates skipped the tadpole stage. (<a href="https://www.newscientist.com/article/2531039-remarkable-fossils-rewrite-the-story-of-how-animals-conquered-the-land/">New Scientist</a> $)<br><em>+ And raises questions about how vertebrates adapted to land. </em>(<a href="https://www.404media.co/a-new-fossil-discovery-just-rewrote-150-years-of-evolutionary-theory/">404 Media</a>)<br><em>+ Sponges may have been the first animals.</em> (<a href="https://www.technologyreview.com/2026/01/06/1129016/sponges-may-have-been-the-first-animals/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<br> <br><strong>3 Bernie Sanders plans to give the public direct ownership of AI firms</strong><br>He’s unveiled new legislation to create an AI sovereign wealth fund. (<a href="https://apnews.com/article/bernie-sanders-ai-public-ownership-57b9f20d96490083e2749adba0f13977">AP News</a>)<br><em>+ It would be funded through a one-time tax on AI companies’ stock.</em> (<a href="https://qz.com/bernie-sanders-ai-sovereign-wealth-fund-public-ownership-061826">Quartz</a>)<br><em>+ And make annual payments directly to Americans.</em> (<a href="https://www.washingtonpost.com/business/2026/06/18/bernie-sanders-proposes-wealth-fund-give-americans-stake-ai/">Washington Post</a> $) <br> <br><strong>4 Investors in China secretly acquired stakes in SpaceX before its IPO</strong><br>One had ties to Chinese military contractors. (<a href="https://www.propublica.org/article/spacex-elon-musk-ipo-foreign-investors-china">ProPublica</a>)<br><em>+ The US fears China has got one of ASML’s top machines. </em>(<a href="https://www.reuters.com/world/china/us-targets-chinese-chipmaking-with-proposed-export-restrictions-asml-others-2026-04-03/">Reuters</a> $)<br> <br><strong>5 Researchers have figured out Russia&#8217;s nuclear-powered missile</strong><br>They call it “a terrible idea”—but not an impossible one. (<a href="https://www.npr.org/2026/06/18/nx-s1-5843252/russia-nuclear-powered-missile-burevestnik">NPR</a>)<br><em>+ NASA is building a nuclear reactor-powered spacecraft.</em> (<a href="https://www.technologyreview.com/2026/04/14/1135848/nasa-nuclear-powered-spacecraft/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<br> <br><strong>6 Longevity medicine faces a do-or-die moment in a landmark trial</strong><br>It will test whether cellular aging can be safely reversed in humans. (<a href="https://www.axios.com/2026/06/18/longevity-medicine-critical-moment">Axios</a>)<br><em>+ The next step is “chemical reprogramming.”</em> (<a href="https://www.technologyreview.com/2026/06/09/1138545/david-sinclair-plans-to-test-whole-body-rejuvenation-drugs-in-the-xprize-competition/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<br> <br><strong>7 Studies suggest AI may already be deskilling professionals</strong><br>Over-reliance appears to weaken doctors’ and engineers’ abilities. (<a href="https://www.nature.com/articles/d41586-026-01947-1">Nature</a>)<br> <br><strong>8 Tech workers who maxed out their AI use are now trying to minimize it</strong><br>Spiralling costs mean “tokenminning” has replaced “tokenmaxxing.” (<a href="https://www.nytimes.com/2026/06/18/technology/ai-token-minimizing.html">NYT</a> $)<br> <br><strong>9 Scientists say the human genome’s structure may confound AI models</strong><br>Which would constrain AI-based models of biology and disease. (<a href="https://www.quantamagazine.org/why-the-human-genomes-tangled-physicality-may-confound-ai-20260618/">Quanta</a>)<br><br><strong>10 A new robotic self-driving toilet brings the bathroom to you</strong><br>The Xiaoban also cleans up and empties itself all on its own. (<a href="https://www.theverge.com/tech/952441/yueban-xiaoban-self-driving-autonomous-toilet">The Verge</a>)</p>
+
+
+
+<p class="has-medium-font-size"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“They hated me. They were doing everything they could to knock me down. And look at them now.”&nbsp;</strong></h2>
+
+
+
+<p>—Donald Trump mocks Mark Zuckerberg and Jeff Bezos in a conversation with Elon Musk that’s recounted in a new book, <a href="https://www.wired.com/story/trump-mocked-mark-zuckerberg-and-jeff-bezos-by-showing-off-fawning-texts/">Wired reports</a>.&nbsp;</p>
+
+
+
+<p class="has-medium-font-size"><strong>One More Thing</strong></p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" height="2000" width="2600" src="https://wp.technologyreview.com/wp-content/uploads/2020/12/JF21_intro.jpeg?w=2600" alt="chicken network" class="wp-image-1013794" srcset="https://wp.technologyreview.com/wp-content/uploads/2020/12/JF21_intro.jpeg 3000w, https://wp.technologyreview.com/wp-content/uploads/2020/12/JF21_intro.jpeg?resize=300,231 300w, https://wp.technologyreview.com/wp-content/uploads/2020/12/JF21_intro.jpeg?resize=768,591 768w, https://wp.technologyreview.com/wp-content/uploads/2020/12/JF21_intro.jpeg?resize=1536,1182 1536w, https://wp.technologyreview.com/wp-content/uploads/2020/12/JF21_intro.jpeg?resize=2048,1576 2048w" sizes="(max-width: 2600px) 100vw, 2600px" /><div class="image-credit">PABLO DELCAN</div>
+</figure>
+</div>
+
+
+<h4 class="wp-block-heading"><strong><br>Technology can help us feed the world, if we look beyond profit</strong></h4>
+
+
+
+<p>The pandemic exposed the weak spots in our interconnected food system. They’re the result of decades’ worth of technological advances, from globe-spanning shipping to refrigeration networks. But technology is not inherently opposed to sustainable and resilient food systems.</p>
+
+
+
+<p>Powerful technologies like genetic modification can create stronger local agriculture and a healthier food system—but they normally aren’t. The challenge is ensuring they serve food security and human well-being, rather than simply maximizing profits.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2020/12/18/1013215/food-technology-sustainability-capitalism-pandemic-gmos/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C">Dive into our food system’s problems and the solutions that technology can provide</a>.</p>
+
+
+
+<p><em>—Fabio Parasecoli</em></p>
+
+
+
+<p class="has-medium-font-size"><strong>We can still have nice things</strong></p>
+
+
+
+<p><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas? </em><a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p>+ This intriguing video tracks the covert reality of <a href="https://www.youtube.com/watch?v=bVc_xY6TWiY">Japan&#8217;s shinobi</a>.<br>+ Dive into this admirably obsessive archive covering <a href="https://www.fieggen.com/shoelace/index.htm">over 100 different ways to tie your shoes</a>.<br>+ One of the world’s largest digital collections of plants and fungi is <a href="https://www.nature.com/articles/d41586-026-01917-7">now available for free</a> to everyone.<br>+ A grand orchestra has beautifully covered Michael Jackson’s &#8220;Human Nature&#8221; at <a href="https://www.youtube.com/watch?v=GSKF-4jBJ-w">Abbey Road Studios</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139327</post-id>	</item>
+		<item>
+		<title>A startup claims it broke through a bottleneck that’s holding back LLMs</title>
+		<link>https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/</link>
+		
+		<dc:creator><![CDATA[Will Douglas Heaven]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 10:40:24 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139313</guid>
+
+					<description><![CDATA[Miami-based AI startup Subquadratic came out of stealth mode last month with a huge claim. It announced that it had solved a mathematical bottleneck that had been holding back large language models for almost a decade. The details were thin, and many people were unconvinced. But Subquadratic has started to bring the receipts, sharing the&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A startup claims to have cracked a decade-old AI bottleneck:&lt;/strong&gt; Miami-based Subquadratic says its new model, SubQ, solves the computational problem that makes LLMs slow and expensive. Many people are skeptical, but the company has now brought in outside validators to back up its bold claims.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The math behind the breakthrough:&lt;/strong&gt; Most LLMs multiply every word against every other word in a document, causing costs to explode as text gets longer. SubQ uses &quot;sparse attention&quot; to skip unnecessary comparisons—a simple idea that many have tried and failed to make work at a competitive level.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Independent tests are promising, but questions remain:&lt;/strong&gt; Third-party firm Appen found SubQ ran 56 times faster than rival approaches and scored 98% on a key long-document retrieval test. Still, the model isn&#039;t widely available yet, and critics note it was built on borrowed weights from an existing Chinese open-source model.&lt;/li&gt;&lt;br&gt;&lt;/ul&gt;" data-chronoton-post-id="1139313" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p>Miami-based AI startup Subquadratic came out of stealth mode last month with a huge claim. It announced that it had <a href="https://subq.ai/introducing-subq">solved a mathematical bottleneck</a> that had been holding back large language models for almost a decade.</p>
+
+
+
+<p>The details were thin, and many people were unconvinced. But Subquadratic has started to bring the receipts, sharing the results of an independent evaluation of its new tech. The results suggest that the company’s claims might be worth paying attention to.</p>
+
+
+
+
+
+<p>According to Subquadratic, it has developed a new kind of LLM, called SubQ, that is faster and cheaper and uses a lot less energy than any other model on the market. The company also claims that SubQ is able to process up to 12 times as much text at once than most other models, allowing it to carry out a range of data-heavy tasks, such as analyzing hundreds of documents or entire code bases.</p>
+
+
+
+<p>What’s more, Subquadratic says, SubQ does this while more or less matching the performance of the best models put out by Google DeepMind, OpenAI, and Anthropic on key tasks like coding.</p>
+
+
+
+<p>The problem was that the company at first provided little evidence for its claims beyond a handful of self-published test scores. And it has yet to make SubQ widely available for people to try out themselves.</p>
+
+
+
+<p>So it’s no surprise that Subquadratic’s claims were met with skepticism. Dan McAteer, an artificial intelligence engineer, <a href="https://x.com/daniel_mac8/status/2051710659822305661">captured the overall response on X</a>: “SubQ is either the biggest breakthrough since the Transformer &#8230; or it’s AI Theranos.”</p>
+
+
+
+<p>A month on, the company has published <a href="https://subq.ai/docs/subq-1-1-small-model-card.pdf">more information about its model</a>, including the results of <a href="https://www.appen.com/whitepapers/subquadratic-preview-model-benchmark-evaluation">additional independent tests</a> run by third-party firm Appen.</p>
+
+
+
+<p>“We expected healthy skepticism,” says Subquadratic cofounder and chief technology officer Alex Whedon. “In hindsight, releasing the third-party benchmarks alongside the initial announcement would have preempted much of the skepticism, which is why we’re taking the time to make sure any future results are fully verified before putting them out.”</p>
+
+
+
+<p>Subquadratic asked Appen, which evaluates other companies’ models, to run its tests on SubQ. The results seem to back up a lot of Subquadratic’s claims. “That was really exciting to me, it validated their architecture,” says Jeanine Sinanan-Singh, Appen’s director of generative AI research.</p>
+
+
+
+<p>“I was like, ‘Wow, this could be a game changer,’ because models struggle with speed and inefficiency,” she adds. “But when you have kind of shocking results, it’s really not as credible when you say it yourself.”</p>
+
+
+
+<p>SubQ won’t replace existing top models across the board, but it could offer huge increases in speed at a fraction of the typical cost for certain tasks. Subquadratic insists that in the long run, though, its breakthrough could change how LLMs are built. “We hope we’re kicking off a new age of efficiency,” says Justin Dangel, the firm’s cofounder and CEO. “We don’t think anybody will be building on transformers in a few years.”</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Attention!</strong></h3>
+
+
+
+<p>To understand why Subquadratic’s claims are a big deal, let’s dig into how most LLMs work. The key mechanism inside an LLM is a type of neural network called a transformer, which runs a process known as dense attention. Today’s LLMs typically chain together multiple transformers. (The foundational paper of the LLM era, published by researchers at Google in 2017, was titled <a href="https://arxiv.org/abs/1706.03762">“Attention Is All You Need.”</a>)</p>
+
+
+
+<p>Dense attention works like this: When a transformer <a href="https://www.technologyreview.com/2026/01/07/1130795/what-even-is-a-parameter/">processes a chunk of text</a>, it first encodes each word (or part of a word, known as a token) with a number. To capture the meaning of the full text, it then multiplies each of those numbers with every other number for that text. For example, a piece of text 10,000 words long would kick off almost 50 million individual multiplications. That’s a lot of computation and the main reason that LLMs are notorious power hogs.</p>
+
+
+
+<p>“If you want to summarize <em>The Great Gatsby</em>, you have to look at the first word and the last word together, and then you have to look at every other combination,” says Dangel.</p>
+
+
+
+<p>As the length of the text increases, the number of computations skyrockets. That’s because each additional number must be multiplied by all other previous numbers. Double the number of words, and you roughly quadruple the number of computations, a rate of increase known as a quadratic expansion.</p>
+
+
+
+<p>(You can picture this yourself: Draw a circle and mark dots around its edge. Each dot is a token. Then draw lines between pairs of dots to represent the multiplication of those two tokens. A circle with five dots will have 10 lines crossing it. Make it 10 dots and you will have 45 lines, 20 dots and you will have 190 lines, and so on.)</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Slashing costs</strong></h3>
+
+
+
+<p>Subquadratic’s solution is to ditch dense attention, the core operation of a transformer, in favor of what’s known as sparse attention, which slashes the number of computations needed. Instead of multiplying the number assigned to each token by every other number, sparse attention selects just some of the numbers to multiply. The idea is that not all relationships between words in a piece of text matter.</p>
+
+
+
+
+
+<p>“Sparse attention says not all of those relationships are important, because they’re not,” says Whedon. “If you’re reading a book, you’re not going to look at the first and second words, first and third—that’s insane.”</p>
+
+
+
+<p>It’s a simple approach, and Subquadratic is not the first to try it. “Pretty much everything under the sun has been attempted,” says Will Depue, an independent AI researcher who previously worked at OpenAI. “It’s not impossible, but it’s akin to running a four-minute mile.”</p>
+
+
+
+<p>Previous techniques for selecting which numbers to multiply and which to ignore have not produced a mechanism that can capture the meaning of a document as well as dense attention can.</p>
+
+
+
+<p>Subquadratic claims to have cracked the problem at last. It pitches SubQ as the first sparse-attention LLM that rivals mainstream dense-attention models in performance.</p>
+
+
+
+<p>“Historically, most mechanisms have used fixed patterns, like always comparing the first word to the fifth,” says Whedon. “That’s pretty limiting. Language is too sophisticated for that. And so, one of the things that makes our mechanism unique is that we dynamically select which ones are important.”</p>
+
+
+
+<p>The firm won’t say exactly how SubQ chooses which words to focus on, but the selection is calculated on the fly and differs for each piece of text the model is given. “That’s kind of where the secret sauce is,” says Whedon.</p>
+
+
+
+<h3 class="wp-block-heading">Testing, testing</h3>
+
+
+
+<p>The upshot is that for certain tasks, SubQ may be faster and cheaper to run than most other models. Appen evaluated SubQ on a handful of standard tests. In a straight-up speed test, which sets a baseline for how fast a model can operate in theory rather than assess what a model can actually do, Appen found that SubQ was 56 times faster than models using FlashAttention, a previous sparse-attention technique. </p>
+
+
+
+<p>On LiveCodeBench, a test that looks at how well models perform on competitive coding problems taken from real contests, SubQ scored 89.7%, putting it in the <a href="https://livecodebench.github.io/leaderboard.html">same ballpark as other top coding models</a>. “This model continues to provide frontier-level performance in coding,” says Appen’s Sinanan-Singh.</p>
+
+
+
+<p>Subquadratic&#8217;s claims about cost are harder to verify because SubQ is not yet widely available. According to Dangel, it costs $2600 to run Anthropic&#8217;s LLM Opus 4.6 through RULER 128, a test developed by Nvidia to assess a model&#8217;s ability to retrieve information from large data sets. And SubQ? &#8220;It cost us eight dollars,&#8221; he says.  </p>
+
+
+
+<p>SubQ does seem to be able to handle very large data sets. The model has a context window (roughly akin to a working memory) up to 12 million tokens long. Most top models today have context windows one million tokens long. In a demo that Whedon ran for me, he asked SubQ to perform a task that required it to reason about information contained in 400 documents. It responded in seconds. When he gave Perplexity—a popular LLM-powered search engine—the same task, it failed to load all 400 documents. </p>
+
+
+
+<p>Appen also ran the needle-in-a-haystack test, which assesses how well a model can retrieve specific information buried in a large amount of data. In its report, Appen states that <a href="https://www.appen.com/whitepapers/subquadratic-preview-model-benchmark-evaluation" data-type="link" data-id="https://www.appen.com/whitepapers/subquadratic-preview-model-benchmark-evaluation">SubQ scored 98% with context windows six million and 12 million tokens long</a>, “sustaining near-perfect long-context retrieval at scales few models are tested at.”</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Too good to be true?</strong></h3>
+
+
+
+<p>Despite the high scores, benchmarks paint an incomplete picture of what a model can and cannot do. Testing under very specific conditions is not a substitute for running a model on a wide range of real tasks.</p>
+
+
+
+
+
+<p>Subquadratic is offering SubQ as a model tailored to coding and to searching very large data sets. It says that tens of thousands of potential users have already signed up for early access, including more than 500 enterprise customers. But there’s a long waitlist, and the firm has given very few people access so far. Subquadratic’s response is that it is a new, small company with limited resources and cannot serve too many people at once.</p>
+
+
+
+<p>Until more people get their hands on the model and try it out for themselves, some skepticism is justified. One nagging issue is that Subquadratic reused the weights (<a href="https://www.technologyreview.com/2026/01/07/1130795/what-even-is-a-parameter/">values set within a model during training that determine how it will behave</a>) from a version of the Chinese open-source model Qwen to bootstrap SubQ, rather than training it from scratch. That’s a common thing for model makers to do, but it cuts across Subquadratic’s claim that it has fully reinvented how LLMs work.  </p>
+
+
+
+<p>“They may have built something real and useful,” says Depue. “But the public evidence does not yet justify the stronger claim that they have solved the quadratic attention bottleneck.”</p>
+
+
+
+<p>In the meantime, Subquadratic cofounder Whedon insists that making something different was his only option. If you want to build a competitive model, you have to have new ideas, he says: “We’re more up against it than OpenAI is.”</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139313</post-id>	</item>
+		<item>
+		<title>The inevitable weakness of metrics</title>
+		<link>https://www.technologyreview.com/2026/06/19/1138778/inevitable-weakness-metrics-quantified-life-book-review/</link>
+		
+		<dc:creator><![CDATA[Bryan Gardiner]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1138778</guid>
+
+					<description><![CDATA[There are plenty of useful things a metric can reveal. There are even more it can obscure or corrupt. It took me well over a decade of tracking my own life in ever greater detail to fully appreciate this duality, which probably reveals something about both me and the nature of measurement. Like a lot&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>There are plenty of useful things a metric can reveal. There are even more it can obscure or corrupt. It took me well over a decade of tracking my own life in ever greater detail to fully appreciate this duality, which probably reveals something about both me and the nature of measurement.</p>
+
+
+
+<p>Like a lot of people bitten by the self-quantifying bug, I initially started gathering personal data to pursue a nebulous collection of goals and desires. As a sedentary technology journalist, I wanted to feel better physically and emotionally, to get outside more, and—where possible—to bring order to some of the messiness and uncertainty of my daily existence. These all seemed to be things that could be improved with the cool clarity of numbers.</p>
+
+
+
+
+
+<p>Self-quantifiers often get stereotyped as obsessive self-optimizers (and <a href="https://protocol.bryanjohnson.com/">many of them are</a>), but my reasons for producing and collecting personal data were less about <a href="https://samkriss.substack.com/p/the-century-of-the-maxxer">life-maxxing</a> and more about life meaning—at least at first. As most people who know me will attest, I do not have now, nor have I ever possessed, a “productivity mindset.” I’m also not all that interested in life hacks, shortcuts, or new ways to compare myself with other people. Instead, what I wanted out of metrics—what I hoped I could divine from a never-ending stream of numbers about my health, work, and social life—was something more elusive: self-knowledge. This was my first mistake.&nbsp;</p>
+
+
+
+<p>The idea that the more we know, the better is so profoundly embedded in our culture that it feels weird to even point it out. Since at least as far back as the Enlightenment, the primary way we’ve all agreed to go about knowing more has been through measurement and quantification. After all, more knowledge—more <em>data</em>—leads to better decisions, which leads to happier, more fulfilled people. Or so we’re told, and with increasing frequency in the era of AI.&nbsp;</p>
+
+
+
+<p>When two <em>Wired</em> magazine editors, Gary Wolf and Kevin Kelly, coined the term “quantified self” in 2007 and helped launch the movement we are all now helplessly a part of, they were essentially selling this very idea. “Unless something can be measured, it cannot be improved,” <a href="https://web.archive.org/web/20130117170255/http://quantifiedself.com/2007/page/3/">wrote Kelly in an early blog post</a>, doing his best impression of <a href="https://pubmed.ncbi.nlm.nih.gov/19199054/">Lord Kelvin</a>. “So we are on a quest to collect as many personal tools that will assist us in quantifiable measurement of ourselves.” Almost 20 years later, that quest is easier than ever thanks to a flood of devices, apps, and websites all designed to help us build our self-­knowledge through numbers.&nbsp;</p>
+
+
+
+<p>My first tool was a small, plastic clip-on Fitbit I started using in 2011. It did one thing: count the number of steps I took in a day. As a lifelong video game player, I was already well acquainted with the <a href="https://www.technologyreview.com/2024/06/13/1093375/gamification-behaviorism-npcs-video-games/">motivational power of simple scoring systems</a>, and I hoped my new gadget would offer the gentle numerical nudge I thought I needed to step away from my Twitter feed and, if not touch grass, at least walk next to some. Walking also seemed to be one of the few times I had what could charitably be called intelligent ideas, which seemed like another promising by-product of doing more of it.</p>
+
+
+
+<p>Alas, that was short-lived. I can’t tell you precisely when “getting out into nature more” or “thinking smarter thoughts” stopped mattering to me as goals, but I suspect it took no more than a few weeks. What I can say with certainty is that my initial goal of 6,000 daily steps quickly turned into 10,000, which then jumped to 15,000 and eventually settled at 20,000 for years. Stories about becoming <a href="https://www.newyorker.com/magazine/2014/06/30/stepping-out-3">a “steps guy”</a> are clichéd at this point, and they’ve earned that status for a reason. &nbsp;</p>
+
+
+
+<p>It didn’t take long for me to trade in pedometers for heart-rate monitors (I also started running), smartwatches, sleep-tracking rings, and an embarrassing number of macronutrient-­tabulating apps. Outside the health and fitness realm, my early career as a journalist also happened to coincide with the rise of social media and web analytics tools like <a href="https://www.cjr.org/tow_center_reports/the_traffic_factories_metrics_at_chartbeat_gawker_media_and_the_new_york_times.php">Chartbeat</a>, which promised to further quantify ­difficult-to-measure aspects of my life, like “job success” and “impact,” by tracking things like page views, followers, retweets, likes, and all sorts of other attentional metrics that now carry great weight.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p style="font-size:30px"><strong>Metrics inevitably redefine your core sense of what’s important, whether you’re aware of the trap or not.</strong></p>
+</blockquote>
+
+
+
+<p>Ultimately, during the 10-plus years I diligently tracked my heart rate, steps, active calories, sleep, story engagement time, stress levels, and other metrics, I gained virtually nothing in terms of greater self-knowledge. (I suppose I did learn that I liked to make numbers go up and down, but who doesn’t?) The swirl of data that followed me everywhere did not lend additional meaning or insight to the way I relate to myself, my work, or the important people in my life. In fact, the more I used numerical proxies, the worse I felt about pretty much everything.&nbsp;</p>
+
+
+
+<p>What I did learn were two important lessons about what happens when you try to quantify the minutiae of your life. First and foremost, whatever the amount of data you’re currently collecting about yourself, it will never feel sufficient. There’s always a new metric around the corner, a better way for a tracker to remix its readings and more accurately measure what’s “important”: heart rate variability, daily stress, exercise “readiness,” cardiovascular or “fitness” ages. Measurement begets more measurement. You can count on it.&nbsp;</p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image alignright size-large is-resized"><img decoding="async" height="2000" width="1316" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg?w=1316" alt="book cover" class="wp-image-1138995" style="width:auto;height:375px" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg 1684w, https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg?resize=197,300 197w, https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg?resize=768,1168 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg?resize=1316,2000 1316w, https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg?resize=1010,1536 1010w, https://wp.technologyreview.com/wp-content/uploads/2026/06/book.nguyen.jpg?resize=1347,2048 1347w" sizes="(max-width: 1316px) 100vw, 1316px" /><figcaption class="wp-element-caption"><strong>The Score: How to Stop Playing Somebody Else’s Game</strong><br>C. Thi Nguyen</figcaption><div class="image-credit">PENGUIN PRESS, 2026</div>
+</figure>
+</div>
+
+
+<p>The second lesson was less obvious but no less significant. The more personal or nuanced your goals are when you set off on your self-quantifying journey, the more likely it is you will ultimately replace them with some simplified metric or ranking. Want to become a better journalist? Why not use page views and leaderboards as a proxy for success? Enjoy cooking and want to improve? Foodie metrics dictate that more complicated recipes with longer ingredient lists are the answer. Even when we know that the value of good journalism isn’t reflected in how many people read a given story or that the joys of cooking are as much about improvisation and experimentation as about successfully following some complex recipe, it’s hard to resist the allure of a simple score or stat. Metrics inevitably redefine your core sense of what’s important, whether you’re aware of the trap or not.&nbsp;</p>
+
+
+
+<p>Over the years, people have invented various terms to describe this phenomenon. In his recent book <em><a href="https://www.penguinrandomhouse.com/books/735252/the-score-by-c-thi-nguyen/">The Score: How to Stop Playing Somebody Else’s Game</a></em>, the philosopher C. Thi Nguyen calls it “value capture.” Value capture happens, he says, when you adopt external sources of measurement and then let them rule you without adapting them to suit your life. “In value capture, you’re essentially outsourcing your values,” Nguyen writes. “You’re letting an external metric or ranking set what’s important for you.” Crucially, you’re also outsourcing the process of figuring out your <em>own</em> sense of meaning. It’s why my walks quickly shifted from feeling meditative to prioritizing miles.&nbsp;</p>
+
+
+
+<p>Individuals, institutions, and indeed entire societies can fall prey to value capture. In fact, once you start noticing it, you start seeing it everywhere—in journalism, education, and business, but also in our food, our hobbies, and, yes, the way we measure our health and happiness. Here’s how Nguyen puts it:</p>
+
+
+
+<p><em>Value capture happens when a restaurant stops caring about making good food and starts caring about maximizing its Yelp ratings. It happens when students stop caring about education and start caring about their GPA. It happens when scientists stop caring about finding truth and start caring about getting the biggest grants. It even happens in religion. A pastor recently told me that his church had become completely obsessed with baptism rates. The higher-ups had established an internal leaderboard in which the pastors competed on monthly baptism rates, and it was starting to dominate everybody’s attention. He’d found himself caring less about the long-term spiritual development of his flock and focusing more on trying to deliver popular sermons that would up his baptism rates and move him up that leaderboard.</em></p>
+
+
+
+<p>At its core, <em>The Score</em> is trying to untangle a mystery that Nguyen, a specialist in the philosophy of games at the University of Utah, has been thinking about for a long time: Why is it that numbers and scoring systems in games can be the source of so much joy and fluidity and play, but public measures and institutional metrics (i.e., scores that apply to the real world) seem to drain the life out of everything and thrust us all into a bleak mindset of grinding optimization?</p>
+
+
+
+<p>To begin to answer this question, he turns to one of the foundational inquiries into the limits of data and quantification, Theodore M. Porter’s 1995 book <em><a href="https://press.princeton.edu/books/paperback/9780691208411/trust-in-numbers">Trust in Numbers: The Pursuit of Objectivity in Science and Public Life</a>.&nbsp;</em></p>
+
+
+
+<p>Porter, a historian of science who specializes in the social power of numbers, has spent his career looking at why quantification has become so dominant, not just in political and bureaucratic life but everywhere. One of his key insights about the inherent attractiveness of quantification, which he calls “a technology of distance,” is that it “minimizes the need for intimate knowledge and personal trust.” Put another way, metrics travel extremely well between different contexts and are easy to grasp and aggregate.&nbsp;</p>
+
+
+
+
+
+<p>Whether it’s a student’s GPA or a country’s GDP, these measures are understood by pretty much everyone. But that understanding comes at a price, Porter reminds us: To arrive at a clear metric, you inevitably need to simplify what you’re attempting to measure, often jettisoning heaps of nuanced, qualitative, or open-ended information so that others can find the resulting number legible.&nbsp;</p>
+
+
+
+<p>No one (hopefully) believes that a GPA captures in any meaningful way a student’s entire educational experience or aptitude for learning, but we’ve agreed to use it because more qualitative assessments are onerous to wade through and require expertise to decipher and compare. Ditto for the economic metric of GDP, which politicians and societies are now compelled to drive higher and higher because a group of economists once concluded that this figure correlates with general economic well-being. &nbsp;</p>
+
+
+
+<p>This is the essential tension at the heart of all data, argues Nguyen. Any institutional quantification, he says, requires that the evaluation procedure and its product be comprehensible across contexts. That profoundly limits what the metric can actually measure. “In value capture, you’re ultimately taking that decontextualized nugget and internalizing it,” he writes. “You’re guiding your life using an evaluative technology that has been engineered to travel between contexts, by stripping it of nuance.”&nbsp;</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p>Every so often I’ll find myself in friendly debate with a “numbers person”—a statistician, an economist, or a friend who’s still a committed self-quantifier. After patiently listening to my measurement-gone-awry examples—the disastrous attempt <a href="https://www.theguardian.com/us-news/2018/mar/30/enduring-pain-how-a-1996-opioid-policy-change-had-long-lasting-effects?__readwiseLocation=">to quantify pain as “the fifth vital sign”</a> in the mid-1990s (which exacerbated the opioid epidemic), or any of the countless examples of <a href="https://bigthink.com/business/the-mcnamara-fallacy-when-data-leads-to-the-worst-decision/">the McNamara fallacy</a>, where decisions in academia, medicine, and politics are based solely on what’s easily measured—many will insist that I’m misunderstanding or misinterpreting the whole point of measuring. Metrics, they’ll say, are simply a <em>means</em>, and the important questions concern the ends for which they are used. In other words, these unfortunate outcomes amount to user error, not something inherently dangerous or misleading about the nature of measurement.&nbsp;</p>
+
+
+
+<p>At some point during these conversations, Goodhart’s Law will invariably come up, usually as an explanation the metrics-minded deploy for why the ends get all mucked up. The principle, which is attributed to the British economist Charles Goodhart, is often expressed as the following: “When a measure becomes a target, it ceases to be a good measure.” I have a profound dislike for Goodhart’s Law, not because I think it’s untrue, but rather for the way it gets interpreted.</p>
+
+
+
+<p>As Nguyen notes, Goodhart’s Law says very little about why metrics fail to capture what’s important—or what to do about it. Find better measures, some will conclude. Don’t let metrics become targets, others will insist. These are not helpful takeaways. <em>All</em> measurements, I would argue, are in fact targets, whether you intend them to be or not. Metrics inevitably present one direction or option as better, Nguyen writes in <em>The Score</em>—“longer lifespans, faster student graduation rates, more page views, higher customer satisfaction scores.” What people are talking about when they bring up Goodhart’s Law isn’t human error; it’s actually a fundamental problem with measurement itself.&nbsp;</p>
+
+
+
+<p>I want to be clear here: Measurement can and does serve a number of vital functions. It has in a very literal sense made the modern world possible, with all its life­-saving, suffering-reducing, and awe-<br>inspiring scientific breakthroughs. When used with care and diligence, metrics can make our progress (or lack of it) clearer and more transparent. Are we decreasing carbon dioxide emissions or not? They can also introduce accountability into formerly opaque systems, such as by measuring whether a company is complying with state and federal regulations. They can even make us more objective, reduce biases, and galvanize us to act.&nbsp;</p>
+
+
+
+<p>But as Nguyen points out throughout <em>The Score</em>, the fundamental weakness of metrics comes when we use them to pursue subtler, more personal goals. What I think many of us miss—what I <em>know</em> I certainly missed—is that there are always trade-offs when you try to distill something important down to a data point. When we turn to metrics to understand ourselves, our social world, and culture as a whole, they will never come close to capturing what matters. Even worse, they’ll often actively obscure it.&nbsp;</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p>Today, I find that numbers have very little to offer when it comes to my daily work, my physical or mental fitness, my relationships, or any other part of my life I consider important. Granted, I’m lucky enough to be in relatively good health at the moment. I don’t have to track my glucose levels or monitor my blood pressure. As a freelance writer, I also have the luxury of not having numbers foisted on me in the form of key performance indicators (KPIs), objectives and key results (OKRs), or any of the endless quantitative evaluations that come baked into pretty much every corporate and gig economy job.&nbsp;</p>
+
+
+
+<p>Still, in a very real sense, there is no escaping metrics or, especially, the logic that accompanies them. Knowing has become numeric, and we all live in a world that increasingly sees us as a collection of numbers—as “data subjects.” The first and most urgent challenge, I’d suggest, is finding a way to keep us from seeing ourselves and each other that way.&nbsp;</p>
+
+
+
+<p>This won’t be easy. As Porter, Nguyen, and countless other philosophers, anthropologists, and historians have already observed, the language of numbers is largely how we ascribe value today—as well as how we digest and metabolize our relationships to ourselves, to others, and to the world around us. Indeed, many of us have accepted not only that metrics have a natural existence in human affairs but that there are in fact <em>no</em> aspects of human life that cannot be somehow translated into data.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p style="font-size:30px"><strong>Knowing has become numeric, and we all live in a world that increasingly sees us as a collection of numbers— as “data subjects.”</strong></p>
+</blockquote>
+
+
+
+<p>So how do we push back? Nguyen’s book offers a useful first step. As he notes again and again in <em>The Score</em>, believing that numbers say something real or useful about human needs and desires gives them power. We can, at the very least, start to seriously question that belief, to ask what meaning and pleasure we might be giving up in pursuit of a metric.</p>
+
+
+
+<p>Doing so will hopefully lead to another realization: that playing the numbers game is ultimately a losing proposition for humans. If we insist on expressing our worth through attentional metrics and productivity scores, if we continue to turn intelligence and creativity into a series of benchmarks for AI to surpass, we’ve already lost. Of course machines will surpass us in a world built around metrics. That is literally what we create them to do. The answer is not to turn ourselves into machines too.&nbsp;</p>
+
+
+
+<p>If there’s one thing that keeps me up at night, it is that we’ve become so accustomed to seeing and understanding the larger world and ourselves through numbers that it has deprived us of the language to express what’s fundamental and valuable about our own humanity. We need this ability now more than ever, especially if we’re going to adequately answer two of the most important questions of our era: What are humans for? And what is AI for?</p>
+
+
+
+<p>As part of my own attempts to disentangle myself from a life of numbers—efforts that started shortly before covid—I’ve abandoned most of the tools of measurement I spent a decade collecting. I’ve largely given up on social media. I stopped using apps to track my health and well-­being. The watch I currently wear tells me the time and the date and nothing else.&nbsp;</p>
+
+
+
+<p>In fact, the only holdover from my days of obsessive self-quantification is a dogmatic devotion to walking—without all the step counting, of course. These days, I walk when I’m feeling disillusioned or overwhelmed; I walk when I can’t figure out how to finish an essay; I also walk because I enjoy spending time outdoors with my dog and catching up on the details of my neighbors’ lives. The benefits of pursuing this daily activity are as clear and obvious to me as anything could be in life. I just can’t express them in a number.&nbsp;</p>
+
+
+
+<p><em>Bryan Gardiner is a writer based in Oakland, California.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1138778</post-id>	</item>
+		<item>
+		<title>Brain-computer interface trials are taking off</title>
+		<link>https://www.technologyreview.com/2026/06/19/1139270/brain-computer-interface-trials-are-taking-off/</link>
+		
+		<dc:creator><![CDATA[Jessica Hamzelou]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Biotechnology and health]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<category><![CDATA[The Checkup]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139270</guid>
+
+					<description><![CDATA[This week, I covered the story of Casey Harrell—a man with ALS who is “the first power user” of a brain implant, according to the researchers who worked with him. Harrell is paralyzed and unable to speak coherently without the device. He has now spent almost three years using a brain-computer interface (BCI) that enables&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A &quot;first power user&quot; of brain implants:&lt;/strong&gt; Casey Harrell, paralyzed and unable to speak coherently due to ALS, has spent nearly three years using a brain-computer interface to work, reconnect with loved ones, and read to his daughter — calling it &quot;nothing short of revolutionary.&quot;&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The field is rapidly expanding:&lt;/strong&gt; Since 2024, the number of people implanted with brain electrodes has more than doubled to an estimated 150, with companies like Neuralink, Synchron, and China&#039;s Neuracle all running active trials.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The technology keeps getting better — but questions remain:&lt;/strong&gt; BCIs have evolved from basic cursor control to full speech decoding with voice cloning, yet researchers still don&#039;t fully understand why devices eventually stop working in some patients&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1139270" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p>This week, I covered <a href="https://www.technologyreview.com/2026/06/15/1138953/man-als-first-power-user-brain-implant-speak-bci/?utm_source=the_checkup&amp;utm_medium=email&amp;utm_campaign=the_checkup.unpaid.engagement&amp;utm_content=06-18-26">the story of Casey Harrell</a>—a man with ALS who is “the first power user” of a brain implant, according to the researchers who worked with him. Harrell is paralyzed and unable to speak coherently without the device. He has now spent almost three years using a brain-computer interface (BCI) that enables him to “speak,” surf the web, and perform his job as a climate activist, largely independently.</p>
+
+
+
+<p>Since Harrell was implanted with the device, in July 2023, a team at the University of California, Davis, has worked with him to adjust and improve its offerings. They’ve refined its accuracy, for example. And they’ve introduced settings including a privacy mode and a “profanity filter” that lets Harrell talk to his daughter without risking accidental swearing.</p>
+
+
+
+<p><strong>Harrell told me that, for him, the device is “nothing short of revolutionary!”</strong> It has enabled him to maintain an income, reconnect with friends and family, and read to his daughter. </p>
+
+
+
+<p>The team that developed his BCI is one of several working on ways to use technology to allow people with paralysis to communicate, engage with the online world, and regain some independence. And Harrell is one of a growing number of people volunteering their brains to, as he puts it, “pay it forward and do the scientific research … [and] get some personal benefit.”</p>
+
+
+
+
+
+<p>Over the past couple of years, the number of BCI trial volunteers has soared. This year, China became the first country to approve a BCI for medical use. Advances in technology are allowing engineers to provide more features than ever. BCI research is properly taking off.</p>
+
+
+
+<p><strong>I should first point out that BCIs come in different forms</strong>. Harrell’s device includes a set of electrodes embedded in his brain that pick up the electrical activity associated with speech. Those electrodes are connected to two docking ports on top of his head that can be plugged into a computer.</p>
+
+
+
+<p>That computer is loaded with software trained to decode his brain signals into phonemes (units of sound in speech) and predict what Harrell wants to say. He can then use an eye gaze tracker to make any corrections before the speech is played out loud.</p>
+
+
+
+<p>But some BCIs don’t need to be “plugged in”—they’re fully implanted and wireless. Others are less invasive; they might involve placing wired electrodes on the surface of the brain or simply wearing a cap of electrodes, for example. There are trade-offs—the closer you get to the neurons you want to record from, the better your signal will be. But generally speaking, the more invasive the surgery, the higher the risk of complications.</p>
+
+
+
+<p><strong>BCIs can also have different functions.</strong> Harrell has ALS, but most BCIs in use today are sitting in the brains of people with spinal cord injuries. Typically, these individuals have some degree of paralysis; for example, they may be unable to move their arms and legs, but their face and ability to speak are unaffected. In those cases, BCIs can be used to control other kinds of devices that might help with mobility.</p>
+
+
+
+<p>In 2024, Michelle Patrick-Krueger, then at the University of Houston, and her colleagues published <a href="https://www.nature.com/articles/s44222-024-00239-5">a roundup of all trials of BCIs conducted between 1998</a>, which is when they believe the first device was implanted, and the end of 2023. They identified 21 research groups that, among them, had trialed BCIs in a total of 67 volunteers.</p>
+
+
+
+<p>“Since then, that number has increased a lot,” says Mariska Vansteensel, a BCI researcher at University Medical Center Utrecht. In January, Neuralink (the BCI company founded by trillionaire Elon Musk) <a href="https://neuralink.com/updates/two-years-of-telepathy/">announced</a> that it has implanted 21 people with its device in the past two years.</p>
+
+
+
+
+
+<p>Synchron, another BCI company, is currently testing its devices in trials in North America and Australia. Shanghai-based Neuracle has been trialing a BCI since November 2024, and it <a href="https://www.technologyreview.com/2026/06/01/1138133/china-world-first-brain-chip/?utm_source=the_checkup&amp;utm_medium=email&amp;utm_campaign=the_checkup.unpaid.engagement&amp;utm_content=06-18-26">recently obtained approval</a> for the device to be used outside of clinical trials. Precision Neuroscience, cofounded by a former co-creator of rival Neuralink, is also trialing its BCI, which sits on the surface of the brain.</p>
+
+
+
+<p>At the same time, academic research has continued. The UC Davis team that worked with Harrell is part of BrainGate—a BCI research effort that has been running for the past two decades. Other academic teams are exploring a variety of devices, from the fully implanted to the minimally invasive.</p>
+
+
+
+<p>Since 2024, when Patrick-Krueger’s paper was published, the number of people who have been implanted with a brain electrode has more than doubled, according to Vansteensel. <strong>“My current estimation would be around 150 people,” she says.</strong></p>
+
+
+
+<p>The technology is improving too. Take the BrainGate trial, for example. The first 17 years of that trial focused on the use of what researchers call “point-and-click” communication—allowing users to control a cursor and “click” with their brain activity. But in recent years the team has pivoted toward decoding speech, says David Brandman, the lead investigator on the team (and the person who implanted Harrell’s electrodes). Today, Harrell’s device uses a voice clone—the speech it produces is based on previous recordings of Harrell’s voice.</p>
+
+
+
+<p><strong>But BCIs are still experimental.</strong> And plenty of questions remain about who might benefit from them—and how long the devices will last. So far, most BCIs have been implanted in people with spinal cord injuries. We know even less about how they might benefit other people who have ALS, for example. In some cases where the devices initially helped people with ALS—even someone who was completely locked in—the BCIs eventually stopped working. And scientists don’t really know why.</p>
+
+
+
+<p>The only way they’ll find out is through more research—and the participation of volunteers like Harrell. So it’s exciting to see trials truly take off. And I promise I’ll update you on where they stand two years from now.</p>
+
+
+
+<p><em>This article first appeared in The Checkup, </em>MIT Technology Review’s<em> weekly biotech newsletter. To receive it in your inbox every Thursday, and read articles like this first, </em><a href="https://forms.technologyreview.com/newsletters/biotech-the-checkup/?_ga=2.241810882.15113993.1664981064-43237434.1647441349"><em>sign up here</em></a><em>.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139270</post-id>	</item>
+		<item>
+		<title>The Download: a new hunt for dark matter and Kenya&#8217;s case for going solar</title>
+		<link>https://www.technologyreview.com/2026/06/18/1139261/the-download-dark-matter-hunt-kenya-solar-power/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Thu, 18 Jun 2026 12:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139261</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The search for dark matter has been blown wide open For decades, physicists have hunted for weakly interacting massive particles (WIMPs), a leading candidate for dark matter. But their search has&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em><br></p>
+
+
+
+<h3 class="wp-block-heading"><strong>The search for dark matter has been blown wide open</strong></h3>
+
+
+
+<p>For decades, physicists have hunted for weakly interacting massive particles (WIMPs), a leading candidate for dark matter. But their search has run into a new problem: neutrinos.&nbsp;</p>
+
+
+
+<p>These tiny particles from the sun and other stars can create a “neutrino fog” that drowns out any signal of dark matter. Hitting the neutrino fog does not, however, mean an end to the search. Researchers just have to shift the focus of their hunt.</p>
+
+
+
+<p>They’re now casting a much wider net. New proposals include quantum sensors, liquid-helium detectors, and even searches in Jupiter’s atmosphere.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2026/06/18/1138755/search-for-dark-matter-blown-wide-open/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out how the search for dark matter has entered entirely new territory</a>.</p>
+
+
+
+<p><em>—Dan Garisto</em></p>
+
+
+
+<p><strong>This story is from the next edition of our magazine, which is all about engineering. </strong><a href="https://www.technologyreview.com/subscribe?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>Subscribe now</strong></a><strong> to get a copy when it lands!</strong></p>
+
+
+
+<h3 class="wp-block-heading"><strong>Entrepreneurs in Nairobi are making the case for going solar</strong></h3>
+
+
+
+<p>Shops with diesel-powered grain mills are common in Nairobi. Milcah Wanjiru’s is different: it runs on either solar energy or the grid.</p>
+
+
+
+<p>About a quarter of Kenya’s population still lacks centralized electricity, and off-grid solar is being promoted as a route to universal access by 2030. In Wanjiru’s case, it cuts operating costs and can improve profits once the upfront investment is recovered.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2026/06/17/1138600/entrepreneurs-nairobi-case-for-going-solar?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Read the full story on the rise of solar milling systems across Kenya and beyond</a>.</p>
+
+
+
+<p><em>—Geoffrey Kamadi</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>Geoengineering still faces major practical challenges</strong></h3>
+
+
+
+<p><em>—Casey Crownhart</em></p>
+
+
+
+<p>Solar geoengineering is often portrayed as a sort of emergency brake. Something along the lines of &#8220;<em>Pull in case of climate emergency to scatter light-reflecting particles to bounce sunlight out of the atmosphere and cool the planet</em>.&#8221;</p>
+
+
+
+<p>But it might be less like a simple brake the more like a complicated, entirely unsolved puzzle. My colleague James Temple dug into these engineering challenges in <a href="https://www.technologyreview.com/2026/06/17/1138743/hacking-atmosphere-geoengineering-reality-check/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">his latest feature story</a>. My biggest takeaway? This all looks a lot harder than I thought.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2026/06/18/1139227/geoengineering-engineering-challenges/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Read the full piece to find out why</a>.</p>
+
+
+
+<p><strong>This </strong><a href="https://www.technologyreview.com/2026/06/18/1139227/geoengineering-engineering-challenges/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>article</strong></a><strong> is from The Spark, our weekly newsletter giving you the inside track on all things climate. </strong><a href="https://forms.technologyreview.com/newsletters/climate-energy-the-spark/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>Sign up</strong></a><strong> to receive it in your inbox every Wednesday.</strong></p>
+
+
+
+<p class="has-medium-font-size"><strong>The must-reads</strong></p>
+
+
+
+<p><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p><strong>1 The Pentagon says it used Grok in strikes on Iran</strong><br>Its AI chief said it helped fire over 2,000 munitions. (<a href="https://www.lemonde.fr/en/international/article/2026/06/17/elon-musk-s-ai-grok-was-used-in-strikes-in-iran-the-pentagon-revealed_6754575_4.html">Le Monde</a>)<br><em>+ He spoke in defense of xAI in a data center pollution lawsuit. </em>(<a href="http://google.com/search?q=DOJ+aims+to+block+suit+over+Musk+data+center+pollution%2C+citing+national+security+nyt&amp;oq=DOJ+aims+to+block+suit+over+Musk+data+center+pollution%2C+citing+national+security+nyt&amp;gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRiPAtIBCDExODRqMGo0qAIAsAIB8QW-iw_rfLcpKA&amp;sourceid=chrome&amp;ie=UTF-8">NYT</a> $)<br><em>+ Officials claim the company is essential to national security. </em>(<a href="https://apnews.com/article/musk-xai-data-center-memphis-pollution-naacp-0e981ca0508d7e4144662392d9d66ab2">AP News</a>)<br><em>+ Conversational AI has entered the war room. </em>(<a href="https://www.technologyreview.com/2026/04/21/1135667/new-war-room-military-ai-artificial-intelligence/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)&nbsp;&nbsp;<br>&nbsp;<br><strong>2 Apple will raise prices due to the memory chip shortage</strong><br>Tim Cook said price increases are “unavoidable.” (<a href="https://www.wsj.com/tech/apple-price-increases-memory-supply-199845b1?mod=tech_lead_story">WSJ</a> $)<br><em>+ AI’s demand for data centers has led to dwindling supplies.</em> (<a href="https://www.reuters.com/business/apple-raise-prices-due-memory-chip-shortage-ceo-tells-wsj-2026-06-17/">Reuters</a> $)<br><em>+ iPhone prices could rise by $200 or more.</em> (<a href="https://www.wsj.com/tech/personal-tech/apple-iphone-price-increase-e846d737?mod=tech_lead_pos1">WSJ</a> $)<br>&nbsp;<br><strong>3 Strikes beyond battlefields are pumping&nbsp;demand for counter-drone tech</strong><br>The market for airport and infrastructure defenses is booming. (<a href="https://www.reuters.com/business/aerospace-defense/drone-strikes-beyond-battlefield-pump-up-market-technology-repel-them-2026-06-18/">Reuters</a> $)<br><em>+ Worried by China, Taiwan is teaching its citizens to fly drones.</em> (<a href="https://www.theguardian.com/world/2026/jun/18/taiwan-citizens-learn-fly-pilot-drones-courses-china">Guardian</a>)<br><em>+ Europe has a drone-filled vision for future war. </em>(<a href="https://www.technologyreview.com/2026/01/06/1129737/autonomous-warfare-europe-drones-defense-automated-kill-chains/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<br>&nbsp;<br><strong>4 Anthropic and DeepMind’s CEOs have called for a US-led AI coalition</strong><br>They want the alliance to shape AI rules and standards. (<a href="https://www.cnbc.com/2026/06/17/anthropic-amodei-google-hassabis-us-ai-coalition-g7.html">CNBC</a>)<br><em>+ Anthropic’s CEO told G7 leaders to “resist the temptation to splinter.”</em> (<a href="https://www.ft.com/content/573925dd-6d41-4185-810d-2b848195903d">FT</a> $)<br>&nbsp;<br><strong>5 American developers are turning to cheaper Chinese AI</strong><br>They say DeepSeek is good enough for a fraction of the cost. (<a href="https://restofworld.org/2026/when-americans-choose-chinese-ai/">Rest of World</a>)<br><em>+ What’s next for Chinese open-source AI?</em> (<a href="https://www.technologyreview.com/2026/02/12/1132811/whats-next-for-chinese-open-source-ai/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<br>&nbsp;<br><strong>6 Two-thirds of Americans think AI is advancing too quickly</strong><br>Pew Research found increasing use but negative views. (<a href="https://www.theverge.com/ai-artificial-intelligence/951653/pew-research-ai-chatbot-usage-advancing-too-quickly">The Verge</a>)<br><em>+ AI is sprinting, and we’re struggling to keep up.</em> (<a href="https://www.technologyreview.com/2026/04/13/1135675/want-to-understand-the-current-state-of-ai-check-out-these-charts/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<br>&nbsp;<br><strong>7 Elon Musk’s next move may be a megamerger of SpaceX and Tesla</strong><br>Shareholders might object, but there’s little they could do. (<a href="https://www.nytimes.com/2026/06/17/business/spacex-tesla-merger-elon-musk.html">NYT</a> $)<br><br><strong>8 White House aims&nbsp;for Anthropic to block jailbreaks may be impossible</strong><br>Security experts say it simply isn&#8217;t technically feasible. (<a href="https://www.wired.com/story/the-white-house-wants-anthropic-to-block-all-jailbreaks-that-may-not-be-possible/">Wired</a> $)<br>&nbsp;<br><strong>9 Ancient DNA is rewriting the history of plague</strong><br>Genomic data suggests it emerged thousands of years earlier. (<a href="https://www.economist.com/science-and-technology/2026/06/17/ancient-dna-is-rewriting-the-history-of-plague">Economist</a> $)<br><br><strong>10 AI image generator Midjourney is shifting&nbsp;to&nbsp;full-body ultrasound scans</strong><br>It also plans to build a spa in San Francisco. (<a href="https://www.theverge.com/ai-artificial-intelligence/952011/midjourney-medical-ai-ultrasound-scan">The Verge</a>)</p>
+
+
+
+<p class="has-medium-font-size"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“We had a great meeting with AI.”&nbsp;</strong></h2>
+
+
+
+<p>—President Trump says negotiations with Anthropic over restoring access to the company’s latest AI models are going well, the <a href="https://www.wsj.com/tech/ai/trump-says-anthropic-negotiations-going-fine-as-ai-model-shutdown-drags-on-90b0a46b?mod=tech_lead_pos2">Wall Street Journal</a> reports.</p>
+
+
+
+<p class="has-medium-font-size"><strong>One More Thing</strong></p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img decoding="async" width="3000" height="1528" src="https://wp.technologyreview.com/wp-content/uploads/2022/08/SO22_techgender-01SC.jpeg?w=3000" alt="" class="wp-image-1057017" srcset="https://wp.technologyreview.com/wp-content/uploads/2022/08/SO22_techgender-01SC.jpeg 3000w, https://wp.technologyreview.com/wp-content/uploads/2022/08/SO22_techgender-01SC.jpeg?resize=300,153 300w, https://wp.technologyreview.com/wp-content/uploads/2022/08/SO22_techgender-01SC.jpeg?resize=768,391 768w, https://wp.technologyreview.com/wp-content/uploads/2022/08/SO22_techgender-01SC.jpeg?resize=1536,782 1536w, https://wp.technologyreview.com/wp-content/uploads/2022/08/SO22_techgender-01SC.jpeg?resize=2048,1043 2048w" sizes="(max-width: 3000px) 100vw, 3000px" /><div class="image-credit">GETTY IMAGES</div>
+</figure>
+</div>
+
+
+<h4 class="wp-block-heading"><strong><br>Why can’t tech fix its gender problem?</strong></h4>
+
+
+
+<p>Women remain grossly underrepresented in the technology industry. At the core of the problem is money: tech has generated enormous personal fortunes, and most of that wealth has gone to men.</p>
+
+
+
+<p>White and Asian men manage 93% of venture dollars. In 2021, only 2% of venture capital funding went to startups founded solely by women.</p>
+
+
+
+<p>The lack of investor and founder diversity doesn’t only determine who gets rich. It also shapes the kinds of problems technology companies set out to solve.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2022/08/11/1056917/tech-fix-gender-problem/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C">Discover why tech’s gender problem has proved so hard to fix—and why a new generation of activists believes change is finally possible</a>.</p>
+
+
+
+<p><em>—Margaret O’Mara</em></p>
+
+
+
+<p><strong>We can still have nice things</strong></p>
+
+
+
+<p><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas? </em><a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p>+ Meet one of the world’s most wonderfully weird animals: <a href="https://www.youtube.com/watch?v=tW50MFtNz30">the aardwolf</a>.<br>+ Escape into this dreamy, minimalist photo collection about <a href="https://www.thisiscolossal.com/2026/06/craig-hubbard-surf-ocean-waves-photos/">the Pacific surf</a>.<br>+ Admire the casual football skills of this Venetian gondolier executing a <a href="https://www.instagram.com/reels/DYQS50PkT5C/">stylish backheel</a> while on the job.<br>+ Explore an interactive prehistoric globe simulation and browse an endless timeline at <a href="https://dinosaurpictures.org/">The Dinosaur Database</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139261</post-id>	</item>
+		<item>
+		<title>Geoengineering still faces major practical challenges</title>
+		<link>https://www.technologyreview.com/2026/06/18/1139227/geoengineering-engineering-challenges/</link>
+		
+		<dc:creator><![CDATA[Casey Crownhart]]></dc:creator>
+		<pubDate>Thu, 18 Jun 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[Climate change and energy]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<category><![CDATA[The Spark]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139227</guid>
+
+					<description><![CDATA[Solar geoengineering is often portrayed as a sort of emergency brake. Something along the lines of Pull in case of climate emergency to scatter light-reflecting particles to bounce sunlight out of the atmosphere and cool the planet. But it might be less like a simple brake and more like a complicated, entirely unsolved puzzle. Some&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Geoengineering is harder than it sounds:&lt;/strong&gt; Cooling the planet by scattering reflective particles seems simple, but researchers are only beginning to untangle the practical challenges involved in pulling it off at scale.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Getting there is half the battle:&lt;/strong&gt; The stratosphere—the sweet spot for depositing particles—sits too high for conventional aircraft, pushing engineers toward radical new plane designs.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Research itself carries real risks:&lt;/strong&gt; Detailed engineering work could hand a roadmap to nations or companies and quietly normalize a technology whose effects could help some regions while harming others.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1139227" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p>Solar geoengineering is often portrayed as a sort of emergency brake. Something along the lines of <em>Pull in case of climate emergency to scatter light-reflecting particles to bounce sunlight out of the atmosphere and cool the planet.</em></p>
+
+
+
+<p>But it might be less like a simple brake and more like a complicated, entirely unsolved puzzle.</p>
+
+
+
+<p>Some researchers are starting to look into how nations or companies would go about trying to cool the planet—and there’s a lot to figure out. My colleague James Temple dug into these engineering challenges in his <a href="https://ter.li/jp72qv4p" target="_blank" rel="noreferrer noopener">latest feature story</a>. My biggest takeaway? This all might be a lot harder than I thought.</p>
+
+
+
+<p>I’ll admit, I’ve always thought of geoengineering as a relatively low-tech solution. That’s partly because over the years we’ve seen some companies do their own low-cost guerrilla “experiments,” <a href="https://www.technologyreview.com/2022/12/24/1066041/a-startup-says-its-begun-releasing-particles-into-the-atmosphere-in-an-effort-to-tweak-the-climate/" target="_blank" rel="noreferrer noopener">tossing balloons up into the atmosphere</a> and <a href="https://www.youtube.com/watch?v=boeprnAEvP4" target="_blank" rel="noreferrer noopener">claiming to have made</a> some small dent in climate change.</p>
+
+
+
+<p>But to actually actively cool the planet in a significant way, and to make sure we understand exactly what effect we’re having, there’s a lot that researchers still need to learn.&nbsp;</p>
+
+
+
+<p>First, there’s the problem of getting up into the atmosphere. Generally, the target for solar geoengineering efforts is the stratosphere, since the air there is drier and more stable, so particles deposited there would stay aloft and move around the planet, lowering temperatures over a wider area and for a longer time.</p>
+
+
+
+<p>You can release the particles in balloons, but balloons may not go where you want them to. And at a large scale, you’d be leaving a lot of litter all over the planet. That leaves aircraft, but conventional planes aren’t suited to fly around in the stratosphere. (Commercial aircraft generally fly at around 12 kilometers above the Earth’s surface, while geoengineering would require reaching roughly 20 kilometers.) The air is thinner higher up, so aircraft with massive wings would probably fare better than more conventional designs.</p>
+
+
+
+<p>One design, from a startup called Iris Aero, shows just how much rethinking of our current flight technologies might be needed—the plane is almost unsettling in its proportions. Its wings are so long, on a stubby little body. It reminds me of a water strider, those bugs that have super-long legs to scurry around on a pond’s surface.</p>
+
+
+
+<p>And that’s just the beginning. There’s also the question of what, exactly, would be best to scatter up in the stratosphere. The idea behind geoengineering comes from volcanoes—after an eruption, sulfuric acid ends up floating around in the atmosphere, and it can temporarily cool the planet. But that chemical is sticky and would be heavy to carry, so scattering some sort of precursor to sulfuric acid would probably be better. Researchers, including some at the University of Chicago, one of the leading institutions in this field, are working to figure out the best formula.&nbsp;</p>
+
+
+
+
+
+<p>I’m struck by how complicated this turns out to be, and I’m also left with a big question: As research turns from modeling and simulations to the practical aspects of this incredibly controversial technology, what does it mean to be doing this work?</p>
+
+
+
+<p>There are major concerns about what effects might come from large-scale attempts to cool the planet. The effects could be positive for some parts of the globe and negative for others. Established weather patterns, like the monsoon season in South Asia, could shift. There are major questions about what the governance for the use of geoengineering should look like, and who gets to decide whether to go ahead.&nbsp;</p>
+
+
+
+<p>Experts who champion research in geoengineering often draw a line between a desire to support learning more about the technology and a call to deploy it. Many would argue that we should understand it better, so we can make informed decisions.</p>
+
+
+
+<p>But to me, there’s a clear difference between atmospheric modeling and detailed engineering work on an aircraft. If there’s public research that essentially amounts to a set of practical instructions, I can’t help but feel like it could enable any number of individual actors or nations to take geoengineering into their own hands. It also might normalize the idea of using the technology.&nbsp;</p>
+
+
+
+<p>Some experts shared concerns along these lines with James, arguing that the shift to practical engineering work requires more oversight. Some called research in this area dangerous.</p>
+
+
+
+<p>One alternative perspective I found interesting came from Shuchi Talati, executive director of the nonprofit Alliance for Just Deliberation on Solar Geoengineering.</p>
+
+
+
+<p>Rather than further practical research making a slippery slope slipperier, it could have the opposite effect, she told James. “The actual practice of R&amp;D will be a sticky slope, because there will be more real-world problems that come up that we haven’t even thought of yet,” she says. Engineering research could challenge the “idealized notions” of how easy the technology would actually be, she adds.</p>
+
+
+
+<p>It’s hard to argue against better understanding potential tools to address climate change. But if we draw a map towards a potential future, it might become difficult to control who follows it.&nbsp;</p>
+
+
+
+<p><em>This article is from The Spark, </em>MIT Technology Review<em>’s weekly climate newsletter. To receive it in your inbox every Wednesday, </em><a href="https://forms.technologyreview.com/newsletters/climate-energy-the-spark/" target="_blank" rel="noreferrer noopener"><em>sign up here</em></a><em>. </em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139227</post-id>	</item>
+		<item>
+		<title>The search for dark matter has been blown wide open</title>
+		<link>https://www.technologyreview.com/2026/06/18/1138755/search-for-dark-matter-blown-wide-open/</link>
+		
+		<dc:creator><![CDATA[Dan Garisto]]></dc:creator>
+		<pubDate>Thu, 18 Jun 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Space]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Features and Investigations]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1138755</guid>
+
+					<description><![CDATA[Underneath an Apennine massif, below the Jinping Mountains of Sichuan, and at the bottom of a South Dakota mine, there is a cosmic hunt afoot. Isolated deep beneath these rocky shields, massive detectors filled with liquid xenon aim to make the first direct detections of dark matter, the long-sought invisible substance whose gravity has sculpted&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>Underneath an Apennine massif, below the Jinping Mountains of Sichuan, and at the bottom of a South Dakota mine, there is a cosmic hunt afoot.</p>
+
+
+
+<p>Isolated deep beneath these rocky shields, massive detectors filled with liquid xenon aim to make the first direct detections of dark matter, the long-sought invisible substance whose gravity has sculpted our universe.</p>
+
+
+
+<p>The hope is that someday, a bit of dark matter called a weakly interacting massive particle (a WIMP, for short) will collide with a xenon atom, creating a burst of light and electric charge. After running for years, these experiments have recently begun seeing infrequent blips from a particle that glides ethereally through ordinary matter until it crashes into the detectors. Unfortunately, the new signal is not produced by dark matter. Instead, the detectors are picking up on something similarly insubstantial but much more mundane: neutrinos, the featherweight subatomic particles that the sun and other stars produce in massive quantities.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p style="font-size:30px"><strong>Physicists’ failure to find dark matter where they thought it was has led to a cornucopia of proposals for new ways to search: quantum sensors, liquid-helium-based detectors, searches in Jupiter’s atmosphere, and more.</strong></p>
+</blockquote>
+
+
+
+<p>Physicists have known for decades that this neutrino background was there; they were just hoping to discover WIMP dark matter first. Now the chance is looking slim. Some of today’s WIMP detectors are simply so large and sensitive that they are entering the so-called “neutrino fog,” in which the ordinary particles are likely to drown out any signal from the main target. There is no shielding these detectors from neutrinos, which easily slip through the Earth itself. That means the next experiment to use this long-standing approach for seeking WIMP dark matter may be the last.&nbsp;</p>
+
+
+
+<p>Hitting the neutrino fog does not, however, mean an end to the search for dark matter. Researchers just have to shift the focus of their hunt. “We haven’t seen WIMP dark matter,” says Kathryn Zurek, a theoretical particle physicist at the California Institute of Technology. Nor, she says, have scientists found new particles in the Large Hadron Collider (LHC), the powerful proton-smashing facility that straddles the border between France and Switzerland. “And so people naturally broaden their scope,” Zurek says. As they do, there are plenty more candidates waiting in the wings</p>
+
+
+
+<p>In other words, the hunt is transforming from a narrow probe into a kind of free-for-all. It’s a big shift. Today, particle physicists are less sure about dark matter’s identity than when they began looking for it. They’ll freely admit that they cannot presume the basics—for example, if the stuff that makes up dark matter is heavier than the Earth or lighter than a radio wave, or if dark matter is one kind of particle or a dozen.&nbsp;</p>
+
+
+
+<p>The uncertainty can be frustrating, even humbling. “The potential range where the candidates could be is so enormous that the odds of any one small experiment finding it are very, very small,” says Hugh Lippincott, a dark matter experimentalist at the University of California, Santa Barbara.&nbsp;</p>
+
+
+
+<p>But physicists’ failure to find dark matter where they thought it was has also led to a cornucopia of proposals for new ways to search: quantum sensors, liquid-helium-based detectors, searches in Jupiter’s atmosphere, and more. “Now there’s a great deal of excitement. And finally, there’s technology there,” says Gray Rybka, a University of Washington physicist who co-leads an experiment looking for axions, an ultra-lightweight dark matter candidate.&nbsp;</p>
+
+
+
+<p>Still, with so many places to look, where does it make sense for physicists to begin again?&nbsp;</p>
+
+
+
+<h3 class="wp-block-heading">Astronomical ignorance</h3>
+
+
+
+<p>For starters: the birth of the universe. Dark matter has been with us since the beginning, and there’s much to learn from those early eons. Maps of the cosmic microwave background—the first light from the universe’s early years—are full of fluctuations caused by the clumpiness of under­lying matter. Reading these cosmic dregs, researchers can tell that only 17% of the matter in the universe is made of ordinary particles like protons and neutrons. The remaining 83% is dark matter, which has little to no interaction with light or ordinary matter other than through gravity.</p>
+
+
+
+
+
+<p>We can tell quite a bit about dark matter from those gravitational effects. We know that the Milky Way contains a halo of the stuff. Our own solar system orbits the galactic center far too quickly to be bound by the tug of ordinary matter alone: without dark matter’s gravitational tether, we would be flung off into intergalactic space. We can also see how the heft of a galaxy’s dark matter bends the path of light as it makes its way to Earth’s telescopes. And on the grandest scale, we can see how superclusters of galaxies are distributed in space like dewdrops on a spiderweb. No cosmological theory without dark matter can explain all these phenomena.&nbsp;</p>
+
+
+
+<p>But all the astronomical and cosmological evidence has little to say about what dark matter is actually made of. “It does not tell you anything about the individual constituents. It just tells you the effect of a bunch of them together,” says Lippincott, who has led the LZ experiment, a WIMP dark matter detector currently in operation at the former Homestake Mine in South Dakota.</p>
+
+
+
+<p>The idea of WIMPs emerged during the 1980s. At the time, theorists were exploring add-ons to the standard model, the overarching theory of particle physics that describes all the universe’s fundamental particles and their interactions. The standard model is powerful but doesn’t account for everything—notably, it omits gravity—so some adjustments seemed necessary. The most popular idea, a class of theories called supersymmetry (SUSY, informally), called for pairing each known particle type in the universe with an as-yet-unseen “super­partner.” To have avoided detection, superpartners would have to have a lot of mass (putting them outside the reach of existing colliders) and be weakly interacting, able to pass ghostlike through matter. That is to say, they would be WIMPs. It didn’t take too long for physicists to realize that the WIMP was also an excellent dark matter candidate: two problems, one particle.&nbsp;</p>
+
+
+
+<p>The appeal of SUSY was so strong that many particle physicists expected to see WIMPs as soon as the LHC turned on in 2008. Instead, as the data came in from the LHC, the most promising SUSY theories were largely ruled out.&nbsp;</p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" height="2000" width="2000" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?w=2000" alt="puzzle pieces showing image of detector" class="wp-image-1138846" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png 2643w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?resize=150,150 150w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?resize=300,300 300w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?resize=768,768 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?resize=2000,2000 2000w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?resize=1536,1536 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-184384453_FINAL.png?resize=2048,2048 2048w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /><figcaption class="wp-element-caption">The PandaX-4T experiment in China’s Sichuan Province, which started up in 2020, is on the hunt for WIMP dark matter, using a detector filled with ultra-high purity liquid xenon.</figcaption><div class="image-credit">ALAMY, GETTY IMAGES; IMAGING BY JANA HEIDENREICH</div>
+</figure>
+</div>
+
+
+<p>WIMPs, though, have lived on, no longer tied to the theory that birthed them. And the latest generation of dark matter detectors have kept the hunt alive. After all, Lippincott says, “the motivation to look for dark matter has not gotten any weaker, right?”&nbsp;</p>
+
+
+
+<p>Now it’s looking as if those WIMPs—if they exist—may be beyond our current powers of detection. There are a range of difficulties, but the most pervasive is that when you’re looking for a needle in a haystack, even a few other needle-shaped objects can cloud the search. Interactions between neutrinos and the xenon inside the detectors, while astronomically rare, do just that.</p>
+
+
+
+<p>A future, final WIMP experiment would investigate the rest of the places WIMPs could be hiding, even peering into the neutrino fog. An effort called XLZD (a somewhat ungainly acronym reflecting a mashup of existing collaborations) would use 60 to 80 metric tons of liquid xenon, which is about the yearly global production of that rare element and at least six times more xenon than the biggest current detector contains. But it may already have been scuttled, for reasons unrelated to the neutrino fog: At a particle physics meeting in December 2025, the US Department of Energy announced that the US would neither host XLZD nor pay its share of the price tag, which could be well over $300 million. “It may be that the project doesn’t happen at all,” Lippincott says. “And then the US pulling out would have effectively killed it.”&nbsp;</p>
+
+
+
+<p>In the meantime, the hunting ground for dark matter has been expanding dramatically. In 2022, researchers developed an enormous plot showing various candidates for what dark matter is made of and their possible masses. The options fell mainly into two ranges that span about 50 orders of magnitude (that’s 10<sup>50</sup>, or 10 with 49 more zeroes). At the heavy end of the scale are primordial black holes, hypothetical asteroid-size objects that formed shortly after the Big Bang and might still be floating about the universe.&nbsp;</p>
+
+
+
+<p>But many physicists are most interested in the lightest option: the axion.</p>
+
+
+
+<h3 class="wp-block-heading">Listen closely</h3>
+
+
+
+<p>Like the WIMP, the axion first emerged as a solution to problems with the standard model. In the axion’s case, it was to address an outstanding question about the strong nuclear force, the fundamental force that holds atomic nuclei together. Axions were proposed by theorists in the 1970s as a mathematical tweak. By adding a particle with a trillionth to a millionth the mass of an electron, they could explain why the strong force seems to behave precisely the same way when it comes to both matter and antimatter even though it doesn’t need to—an unanswered question known as the strong CP problem.&nbsp;</p>
+
+
+
+<p>Axions would be abundant and interact infrequently with ordinary matter, two necessary features for dark matter. Detecting axions is no walk in the cosmic park, though. The delicate particles carry only a hint of energy—about as much as a radio wave. That makes them imperceptible to traditional particle detectors. (Proton collisions at the LHC, for example, pack about a quintillion times more energy.)</p>
+
+
+
+
+
+<p>Physicists have developed strategies they hope will bear fruit. One of the most promising ideas is to use an ultracold chamber suffused with a strong magnetic field like a radio, tuning it to specific wavelengths. If an axion happens to be resonant, meaning it has the same wavelength as the chamber, it stands the chance of transforming into something far easier to detect: a particle of light. The first full-size detector, called a haloscope, was built at Lawrence Livermore National Laboratory in 1994; today there is a coterie of detectors around the world, with quirky acronymic names like MADMAX and ABRACADABRA.</p>
+
+
+
+<p>Fiddling with a cosmic radio to listen for a rare invisible particle is tricky and requires quantum sensors cooled to millikelvin temperatures, a fraction of a degree above absolute zero. Even that doesn’t entirely negate background noise. “At one point, we detected a ‘message from God’ in our experiment,” Rybka tells me wryly. “We looked it up in the FCC allocation of spectrum. It was a religious programming station.”&nbsp;</p>
+
+
+
+<p>So far, particle physicists have combed somewhere between 10% and 20% of the parameter space—the area on a chart showing how massive and interactive dark matter might be—where an axion that solves the strong CP problem might exist. But the search for axions might not end there. Physicists are also looking for axions that don’t address the strong CP problem but could still be dark matter. “More and more people are thinking about models specifically for dark matter, even without connecting that to any other problem,” says Stefania Gori, a theorist at the University of California, Santa Cruz. “Of course,” she says, “if one can solve more than one problem at once, it’s even nicer.”</p>
+
+
+
+<h3 class="wp-block-heading">Quiet revolution</h3>
+
+
+
+<p>As dark matter has continued to go undetected, physicists have dropped some of their theoretical desiderata. Modern candidates don’t need the convenience of WIMPs or the clean simplicity of axions; they need only fulfill the requirements for dark matter.</p>
+
+
+
+<p>The poster child for these unpretentious candidates is low-mass dark matter, so named because it is somewhere between an electron and a proton in weight. If a WIMP is a billiard ball, low-mass dark matter is a ping-pong ball, explains Rouven Essig, a theorist at Stony Brook University. Like a ping-pong ball hitting bowling pins, low-mass dark matter wouldn’t have enough heft to produce a clear signal from a collision with atomic nuclei. “One needed to really come up with new ideas for how one could detect the signals, and then, of course, also new technologies,” says Essig.&nbsp;</p>
+
+
+
+<p>Researchers have designed novel detectors and installed them in underground labs around the world—often right next to their WIMP-detecting forebears. Some of the new machines look for evidence that particles have collided with electrons and ionized them. Others peer into crystals whose lattices should jiggle subtly after a bump from such a particle. There are even proto­types that look for hints in liquid helium, a sensitive superfluid that should throw up a splash when hit by incident dark matter.</p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" height="2000" width="2000" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?w=2000" alt="puzzle pieces with image of dots arranged to fill a circle" class="wp-image-1138847" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png 2663w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?resize=150,150 150w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?resize=300,300 300w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?resize=768,768 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?resize=2000,2000 2000w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?resize=1536,1536 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/06/GettyImages-185237098_3spot.png?resize=2048,2048 2048w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /><figcaption class="wp-element-caption">This array of light-sensing photomultiplier tubes was used in XENON1T, a dark matter detector at INFN Gran Sasso National Laboratory in Italy. Its successor, XENONnT, is now in operation and boasts more than eight metric tons of liquid xenon.</figcaption><div class="image-credit">XENON COLLABORATION, GETTY IMAGES; IMAGING BY JANA HEIDENREICH</div>
+</figure>
+</div>
+
+
+<p>There is, however, a rub: noise. While all experiments in dark matter detection are hampered by noise from the outside world, low-mass searches also suffer from the intrinsic din of their detector mediums. Atomic lattices like those inside crystals are like a crowded subway car, naturally prone to shaking and jostling their electron passengers. It’s not the quiet space you want if you’re looking for dark matter.&nbsp;</p>
+
+
+
+<p>This noise has created challenges. In 2020, a surprising number of what physicists call “excess events” cropped up across a range of detectors looking for low-mass dark matter. Could they, some physicists wondered, be a signal of dark matter? Unfortunately, the noise causing most of these readings has been identified, and the answer is a pretty firm “no.”&nbsp;</p>
+
+
+
+
+
+<p>Background noise can come from anywhere: impurities in silicon-based detectors, materials that have spent too long on Earth’s surface (cosmic rays make them lightly radioactive). In one experiment, a crystalline detector was clamped too hard; the extra pressure caused vibrations that looked like evidence of dark matter. “It’s always been true that understanding those backgrounds has been difficult,” says Dan McKinsey, an experimentalist at Lawrence Berkeley National Laboratory. “But we’ve shifted our regime so quickly that suddenly we don’t understand, as a community, what the key backgrounds are.”</p>
+
+
+
+<p>Getting a handle on that background noise is key, especially as experiments to detect low-mass dark matter get bigger. In a few years, for example, McKinsey and his colleagues plan to install a number of tabletop experiments in Modane, France, underneath 1,700 meters of solid rock on the Italian border. One of them is a vessel with about a tablespoon of ultracold liquid helium. If a particle of low-mass dark matter impacts the liquid, it will generate a vibration that sprays thousands of helium atoms upward, where silicon detectors will look for microscopic changes in voltage. Other setups will work with sapphire-silica crystals and gallium arsenide, a semiconductor.&nbsp;</p>
+
+
+
+<p>These experiments will help researchers identify the best approaches to use for bigger, more sensitive—and more expensive—detectors. “There’s still lots of ideas, and it’s still not quite clear what’s going to be the best one to really scale up,” Essig says. For now, if it fits on a table and can plausibly detect dark matter, physicists are willing to try it.</p>
+
+
+
+<h3 class="wp-block-heading">The utmost gravity&nbsp;</h3>
+
+
+
+<p>The hunting ground for dark matter extends past the surface of any table, or even Earth itself. Some researchers have suggested we look for the stuff not in underground laboratories but on planets, stars, and moons. If dark matter particles occasionally annihilate when they encounter one another, they could ionize hydrogen in the atmosphere of a planet, creating an <a href="https://arxiv.org/abs/2408.15318">ultraviolet aurora</a> visible from space. This self-annihilation could also be a strong source of heat—enough to melt a planet’s core. The fact that Earth’s core is solid provides limits for dark matter’s characteristics, and&nbsp;measuring the temperatures of planetary&nbsp;cores more precisely could set even more stringent constraints.</p>
+
+
+
+<p>Searching for astrophysical signs of dark matter is not new, but in recent years physicists have become almost artistic with their proposals. One particularly evocative suggestion: looking at the icy ocean of Jupiter’s moon Ganymede. If dark matter is indeed really heavy—possibly a primordial black hole—it could <a href="https://arxiv.org/abs/2508.00054">punch through the surface</a> and leave a crater that looks very different from one caused by an asteroid.</p>
+
+
+
+<p>Some particle physicists think it would be better to drop all the existing assumptions and refocus. “Everything we know about dark matter has come from its interaction with gravity,” says Caltech’s Zurek. If you concentrate more specifically on that interaction, she says, at least “you’re guaranteed to learn something.” We know how dark matter behaves on the scale of the observable universe as far down as galaxies. “Below that, we really know very little about how dark matter collapses under the weight of gravity,” Zurek says. How, for example, does it clump up on the level of a solar system?&nbsp;</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p style="font-size:30px"><strong>In recent years physicists have become almost artistic with their proposals. One particularly evocative suggestion: looking at the icy ocean of Jupiter’s moon Ganymede.</strong></p>
+</blockquote>
+
+
+
+<p>This isn’t a “next year” or “next five years” project. The technologies physicists have now are simply not sensitive enough to search for these gravitational interactions. So Zurek is thinking long term. Really long term. “It’s going to take decades, like probably 100 years,” she acknowledges. “It may not be something that I see in my lifetime.”&nbsp;</p>
+
+
+
+<p>Someday—perhaps by monitoring the timing of distant pulsars (the spinning remnants of dead stars) or measuring slight perturbations in gravitational interaction between atoms suspended in lasers—physicists could learn more about dark matter’s true nature.&nbsp;</p>
+
+
+
+<p>For now, the scale of the problem seems daunting, especially compared with the ones particle physicists have tackled in the past. Before the LHC even turned on, for example, those hunting for the Higgs boson had hemmed their quarry in. They knew, from rigorous theoretical calculations and robust experimental measurements, that if the boson existed, it had to weigh between 120 times and 150 times the mass of a proton. Soon after the LHC began smashing protons, the Higgs popped out of the data, right at 133 times the mass of a proton.</p>
+
+
+
+<p>Dark matter, by contrast, remains an almost total mystery. Rybka likens guessing about its mass or its interaction strength to “drawing numbers out of a hat.” “We literally don’t even know what the hat looks like,” he adds.&nbsp;</p>
+
+
+
+<p>With this many unknowns, success is far from certain, and the researchers have no illusions. “There’s no discovery guaranteed. You might be wasting your time completely,” Essig says.&nbsp;</p>
+
+
+
+<p>None of this has dissuaded him or others. “That’s just the nature of the problem. We have to search far and wide and explore lots of things,” Essig says. “If you don’t like it, do something else.”&nbsp;</p>
+
+
+
+<p><em><a href="https://dangaristo.com/">Dan Garisto</a> is a freelance physics journalist based in Syracuse, New York. </em></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1138755</post-id>	</item>
+		<item>
+		<title>The Download: a reality check for geoengineering and the science of interoception</title>
+		<link>https://www.technologyreview.com/2026/06/17/1139200/the-download-solar-geoengineering-interoception/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Wed, 17 Jun 2026 12:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139200</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Hacking the atmosphere: geoengineering gets a reality check Solar geoengineering, the controversial idea that we could deliberately intervene in the climate system to counteract global warming, is moving beyond computer simulations&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em><br></p>
+
+
+
+<h3 class="wp-block-heading"><strong>Hacking the atmosphere: geoengineering gets a reality check</strong></h3>
+
+
+
+<p>Solar geoengineering, the controversial idea that we could deliberately intervene in the climate system to counteract global warming, is moving beyond computer simulations and into the practical engineering challenges required to make it real.</p>
+
+
+
+<p>Researchers are now working on aircraft, materials, and other systems for solar geoengineering. But as they delve into these details, they’re finding that even early deployment would require significant new infrastructure, time, and investment.</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2026/06/17/1138743/hacking-atmosphere-geoengineering-reality-check/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out what happens when solar geoengineering encounters the realities of trying to cool the planet</a>.</p>
+
+
+
+<p><em>—James Temple</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>MIT Technology Review Narrated: inside interoception, the hidden sense of how you feel inside</strong></h3>
+
+
+
+<p>Scientists have a word for how we sense ourselves from the inside: interoception. Today, thanks to a 2021 Nobel Prize and new tools that can map internal signaling across the body, research into interoception is taking off.</p>
+
+
+
+<p>As researchers decode how signals move between body and brain, a clearer picture is starting to take shape—<a href="https://www.technologyreview.com/?p=1138833&amp;preview=true&amp;_thumbnail_id=1137352&amp;utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">with implications for how we treat conditions from obesity to anxiety</a>.</p>
+
+
+
+<p><em>—Katherine W. Isaacs</em></p>
+
+
+
+<p><strong>This is our latest </strong><a href="https://www.technologyreview.com/?p=1138833&amp;preview=true&amp;_thumbnail_id=1137352&amp;utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>story</strong></a><strong> to be turned into an MIT Technology Review Narrated podcast, which we publish each week on </strong><a href="https://open.spotify.com/show/6QefEeY1IKYVn5w6nUV83Y"><strong>Spotify</strong></a><strong> and </strong><a href="https://podcasts.apple.com/gb/podcast/mit-technology-review-narrated/id1523584878"><strong>Apple Podcasts</strong></a><strong>. Just navigate to MIT Technology Review Narrated on either platform, and follow us to get all our new content as it’s released.</strong></p>
+
+
+
+<p class="has-medium-font-size"><strong>The must-reads</strong></p>
+
+
+
+<p><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p><strong>1 SpaceX is now valued higher than Amazon </strong><br>Its market value hit $2.659 trillion yesterday. (<a href="https://www.axios.com/2026/06/16/spacex-amazon-market-cap">Axios</a>)<br><em>+ A post-IPO stock surge also briefly pushed it above Microsoft’s.</em> (<a href="https://qz.com/spacex-stock-market-cap-microsoft-fourth-largest-061626">Quartz</a>)<br><em>+ It&#8217;s now the world’s fifth most valuable company. </em>(<a href="https://www.theguardian.com/science/2026/jun/16/spacex-ai-coding-anysphere-cursor-amazon-market-valuation-xai">Guardian</a>)<br><em>+ SpaceX is acquiring AI coding startup Cursor for $60 billion.</em> (<a href="https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html">CNBC</a>)</p>
+
+
+
+<p><strong>2 G7 leaders want access to top US AI models</strong><br>They&#8217;re pushing to escape restrictions on the likes of Fable 5. (<a href="https://www.reuters.com/legal/government/g7-leaders-discuss-trusted-partners-access-cutting-edge-us-ai-models-sources-say-2026-06-16/">Reuters</a> $)<br><em>+ The Mythos shutdown has sparked a global scramble for sovereign AI. </em>(<a href="https://fortune.com/2026/06/16/anthropic-shutdown-sparks-global-scramble-for-sovereign-ai/">Fortune</a>)<br><em>+ The world is looking to ditch US AI models. </em>(<a href="https://www.technologyreview.com/2025/03/25/1113696/why-the-world-is-looking-to-ditch-us-ai-models/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p><strong>3 Trump&#8217;s AI export strategy has run into Trump&#8217;s export controls</strong><br>His administration risks undermining its own AI plans. (<a href="https://www.axios.com/2026/06/16/trump-ai-export-strategy-export-control">Axios</a>)<br><em>+ It now effectively has a licensing regime for frontier AI. </em>(<a href="https://fortune.com/2026/06/16/trump-administration-licensing-regime-for-frontier-ai-models-ad-hoc-and-opaque-eye-on-ai/">Fortune</a>)<br><em>+ Here’s how a top Chinese AI model overcame US sanctions. </em>(<a href="https://www.technologyreview.com/2025/01/24/1110526/china-deepseek-top-ai-despite-sanctions/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)<strong> </strong></p>
+
+
+
+<p><strong>4 Huawei’s big comeback has exposed the limits of US chip controls</strong><br>It’s overcome restrictions on advanced chipmaking gear. (<a href="https://www.ft.com/content/234c9aeb-33aa-469e-844d-f721e81296cf">Financial Times</a> $)<br><em>+ The AI boom has ignited Asia’s chip companies. </em>(<a href="https://www.nytimes.com/2026/06/16/technology/taiwan-south-korea-ai-chips.html">NYT</a> $)</p>
+
+
+
+<p><strong>5 AI fears are pushing Silicon Valley toward gene-editing startups<br></strong>They&nbsp;want smarter babies to counter superintelligent AI. (<a href="https://www.motherjones.com/politics/2026/04/gene-editing-optimization-thiel-altman-armstrong-andreessen-ai-iq/">Mother Jones</a>)<br><em>+ The pursuit of perfect babies is an ethical mess.</em><strong> </strong>(<a href="https://www.technologyreview.com/2025/10/16/1125159/ethics-embryo-screening-reproduction-baby/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p><strong>6 A brain implant has enabled a speechless ALS patient to work full-time<br></strong>The system translates his brain activity into speech. (<a href="https://www.theregister.com/science/2026/06/16/ai-and-brain-computer-interface-allow-speechless-als-patient-to-work-a-full-time-job/5256492">The Register</a>)<strong><br></strong><em>+ He’s become the first “power user” of a BCI. </em>(<a href="https://www.technologyreview.com/2026/06/15/1138953/man-als-first-power-user-brain-implant-speak-bci/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p><strong>7 A leak has revealed details of Peter Thiel’s secret society</strong><br>Its program ranges from cult-building to prepping for World War III. (<a href="https://www.wired.com/story/leak-exposes-members-of-peter-thiels-secretive-dialog-society/">Wired</a> $)</p>
+
+
+
+<p><strong>8 ChatGPT’s market share has slipped below 50% for the first time</strong><br>Thanks to the rise of Gemini and Claude. (<a href="https://techcrunch.com/2026/06/16/chatgpts-market-share-slips-below-50-for-first-time/">TechCrunch</a>)</p>
+
+
+
+<p><strong>9 A quantum state that lasts forever may finally be within our grasp<br></strong>Experiments suggest that quantum “eternity” is possible. (<a href="https://www.newscientist.com/article/2529039-a-quantum-state-that-lasts-forever-may-finally-be-within-our-grasp/">New Scientist</a> $)</p>
+
+
+
+<p><strong>10 Commodore has made a digital detox phone that isn’t dumb</strong><br>The Callback combines gadget nostalgia with modern needs. (<a href="https://www.theverge.com/tech/950190/commodore-callback-flip-phone">The Verge</a>)</p>
+
+
+
+<p class="has-medium-font-size"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“The Entity List is like whack-a-mole and you&#8217;ve got to ‌keep whacking </strong><strong>⁠</strong><strong>the moles.”&nbsp;</strong></h2>
+
+
+
+<p>—Philip Luck, who studies global supply chains at the Center for Strategic and International Studies, tells <a href="https://www.reuters.com/world/china/us-holds-off-blacklisting-chinas-deepseek-more-than-100-firms-deemed-security-2026-06-17/">Reuters</a> that a lack of new blacklistings is likely leading American innovations to adversaries who could use them against the US.</p>
+
+
+
+<p class="has-medium-font-size"><strong>One More Thing</strong></p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="2234" height="1212" src="https://wp.technologyreview.com/wp-content/uploads/2022/02/T1042.png?w=2234" alt="A model generated by AlphaFold shows how amino acids fold to form a protein." class="wp-image-1046337" srcset="https://wp.technologyreview.com/wp-content/uploads/2022/02/T1042.png 2234w, https://wp.technologyreview.com/wp-content/uploads/2022/02/T1042.png?resize=300,163 300w, https://wp.technologyreview.com/wp-content/uploads/2022/02/T1042.png?resize=768,417 768w, https://wp.technologyreview.com/wp-content/uploads/2022/02/T1042.png?resize=1536,833 1536w, https://wp.technologyreview.com/wp-content/uploads/2022/02/T1042.png?resize=2048,1111 2048w" sizes="auto, (max-width: 2234px) 100vw, 2234px" /><div class="image-credit">COURTESY OF DEEPMIND</div>
+</figure>
+</div>
+
+
+<h4 class="wp-block-heading"><strong><br>This is the reason Demis Hassabis started DeepMind</strong></h4>
+
+
+
+<p>Watching DeepMind’s AI master the ancient board game Go, Demis Hassabis realized that his company was ready to take on one of the most important and complicated puzzles in biology: predicting the structure of proteins.&nbsp;</p>
+
+
+
+<p>The result was AlphaFold2, an AI that could predict the shape of proteins down to the nearest atom. “It’s the most complex thing we’ve ever done,” Hassabis told <em>MIT Technology Review</em>.</p>
+
+
+
+<p>Taking on scientific problems is the culmination of what Hassabis set out to achieve, and it’s what he wants to be known for.&nbsp; “This is the reason I started DeepMind,” he says. “In fact, it’s why I’ve worked my whole career in AI.”</p>
+
+
+
+<p><a href="https://www.technologyreview.com/2022/02/23/1045016/ai-deepmind-demis-hassabis-alphafold/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C">Discover how he plans to transform science with AI</a>.&nbsp;</p>
+
+
+
+<p><em>—Will Douglas Heaven</em></p>
+
+
+
+<p class="has-medium-font-size"><strong>We can still have nice things</strong></p>
+
+
+
+<p><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas? </em><a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p>+ This mesmerising footage of wind rolling through grass <a href="https://www.reddit.com/r/oddlysatisfying/comments/1tzqvwo/wind_rolling_through_grass/">looks like CGI</a>.<br>+ The glorious early days of internet discovery have been revived by the return of <a href="https://stumbleupon.cc/">StumbleUpon</a>.<br>+ A German subway entrance has been delightfully designed as an old tram car <a href="https://www.atlasobscura.com/places/bockenheimer-warte-subway-station-entrance">crashing into the pavement</a>.<br>+ <a href="https://lastmuseum.com/">The Last Museum</a> lets you search across 5.8 million museum artworks spanning from 3000 BC to the present day.</p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139200</post-id>	</item>
+		<item>
+		<title>Entrepreneurs in Nairobi make the case for going solar</title>
+		<link>https://www.technologyreview.com/2026/06/17/1138600/entrepreneurs-nairobi-case-for-going-solar/</link>
+		
+		<dc:creator><![CDATA[Geoffrey Kamadi]]></dc:creator>
+		<pubDate>Wed, 17 Jun 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Climate change and energy]]></category>
+		<category><![CDATA[App]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1138600</guid>
+
+					<description><![CDATA[Most of Kenya’s power grid runs on renewables. But with 25% of communities lacking centralized electricity, the nation is looking to off-grid solar to hit its goal of delivering universal electricity access by 2030 without driving up emissions. The ever-­improving economics of solar technology have helped. A couple of years ago, a panel cost about&#8230;]]></description>
+										<content:encoded><![CDATA[
+<figure class="wp-block-image alignleft size-large is-resized"><img loading="lazy" decoding="async" height="2000" width="2000" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?w=2000" alt="globe icon with Nairobi indicated" class="wp-image-1138667" style="width:auto;height:150px" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg 2500w, https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?resize=150,150 150w, https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?resize=300,300 300w, https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?resize=768,768 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?resize=2000,2000 2000w, https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?resize=1536,1536 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/06/map-nairobi.jpg?resize=2048,2048 2048w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /><figcaption class="wp-element-caption">__________________________<br><strong>THE PLACE</strong><br>Nairobi, Kenya</figcaption></figure>
+
+
+
+<p><em>Most of Kenya’s power grid runs on renewables. But with 25% of communities lacking centralized electricity, the nation is looking to off-grid solar to hit its goal of delivering <a href="https://www.iea.org/news/kenyas-energy-sector-is-making-strides-toward-universal-electricity-access-clean-cooking-solutions-and-renewable-energy-development">universal electricity access</a> by 2030 without driving up emissions. The ever-­improving economics of solar technology have helped. A couple of years ago, a panel cost about $3 a watt; now it’s down to cents. </em></p>
+
+
+
+<p>On the margins of a bustling Nairobi, we wind past a mix of high-rises and hardware shops interspersed with small plots growing corn or potatoes. After a few minutes, we arrive at a street-side stall run by the bespectacled Milcah Wanjiru. She sells plenty of half-liter packets of milk, loaves of bread, and matches, but Wanjiru’s core business is a service: She mills corn flour for local residents, which they most often use in <a href="https://www.tiktok.com/@iriken__/video/7556648216947707167">ugali</a>—a common Kenyan dish that is similar to polenta, albeit less creamy. </p>
+
+
+
+<p>In the middle of her small shop, a milling machine stands on three adjustable legs. “Whenever customers came to mill their grain, they asked for other goods,” says Wanjiru, “and this is how I got to stock these other items.”&nbsp;</p>
+
+
+
+<p>Shops with a grain mill are common here in rural areas and most neighborhoods, especially low-income ones—even in the city. But most of these mills burn diesel fuel. Hers? It runs on either solar energy or electricity from the grid.&nbsp;</p>
+
+
+
+<p>Matt Carr, the CEO and cofounder of <a href="https://agsol.com/">Agsol</a>, the company that designed Wanjiru’s mill, is here with me, visiting to get her feedback on his product. One issue bothers her. “It can be slow,” Wanjiru tells Carr, explaining that grains can get stuck in the front chamber where they feed into the machine. Sometimes, the whole thing jams. </p>
+
+
+
+<p>Carr says the mill automatically reduces its speed if the grain is at all damp, so that the pulverizing hammers within can squeeze out as much flour as possible. That process can unfortunately lead to the problem she’s describing.&nbsp;</p>
+
+
+
+
+
+<p>Overall, Wanjiru seems happy with the machine, which she’s been using since December 2025. It makes running her business cheaper. About 40% of what shop owners who use diesel-powered mills charge customers goes toward paying for fuel, according to Carr, whereas operating Agsol’s solar-powered machine can be up to 80% more profitable once the initial cost (about $1,300) is paid off, which takes between six and 12 months. Wanjiru also likes the fact that—unlike diesel-burning models—her mill can handle very small amounts of grain, which has brought a few new customers her way. &nbsp;</p>
+
+
+
+<p>Carr launched the first Agsol product in 2018 in Kenya and has raised over $4 million of investment—much of that via <a href="https://energycatalyst.ukri.org/">a UK government program</a> that supports clean energy projects in the region. Last year, Agsol sold 530 units. The company, which is based just outside Nairobi, has received orders from as far as Mozambique and Angola.</p>
+
+
+
+<p>As we say goodbye to Wanjiru, she turns and bends over burlap sacks half full of peanuts, mung beans, rice, and millet, arranged neatly on wooden pallets on the cement floor. She lifts a scoopful from one of the sacks and dumps its contents on a scale. A customer waits to be served.&nbsp;</p>
+
+
+
+<p><em>Geoffrey Kamadi is an award-winning freelance journalist based in Nairobi, focusing on science, climate change, environment, technology, and development.&nbsp;</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1138600</post-id>	</item>
+		<item>
+		<title>Hacking the atmosphere: Geoengineering gets a reality check</title>
+		<link>https://www.technologyreview.com/2026/06/17/1138743/hacking-atmosphere-geoengineering-reality-check/</link>
+		
+		<dc:creator><![CDATA[James Temple]]></dc:creator>
+		<pubDate>Wed, 17 Jun 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Climate change and energy]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Features and Investigations]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1138743</guid>
+
+					<description><![CDATA[Jim Franke pulls away the cover page of a presentation on the wraparound desk in his office, revealing an illustration of an odd-­looking aircraft with massive wings stretching out from a stubby fuselage. The uncrewed plane is soaring thousands of meters higher than commercial jets fly—so high you can see the curvature of the Earth.&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>Jim Franke pulls away the cover page of a presentation on the wraparound desk in his office, revealing an illustration of an odd-­looking aircraft with massive wings stretching out from a stubby fuselage.</p>
+
+
+
+
+
+<p>The uncrewed plane is soaring thousands of meters higher than commercial jets fly—so high you can see the curvature of the Earth. It’s precisely the type of aircraft one would need to begin artificially cooling the planet. Those outsize wings would keep the plane and its payload aloft in the stratosphere, about a dozen miles (or 20 kilometers) above the surface, where the air is much thinner—as little as 5% the density near the ground. Once at altitude, the plane would release materials that could, after a few steps of chemistry, reflect sunlight back into space.</p>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p>“If you want to get to 20 kilometers in the near term, this is probably the best bet,” says Franke, a research assistant professor at the University of Chicago.</p>
+
+
+
+<p>Franke is one of a small but growing cohort of scientists focused on the engineering challenges associated with solar geoengineering, the controversial idea that we could deliberately intervene in the climate system to counteract global warming.</p>
+</div>
+
+
+
+
+
+<p>The concept came from volcanoes. Massive eruptions in the past have reduced temperatures worldwide by blasting sulfur dioxide and other compounds into the stratosphere, where they convert into sunlight-scattering particles. Hundreds of studies in recent decades have suggested that a human attempt to mimic this mechanism would work quickly and efficiently—at least within the confines of climate models.</p>
+
+
+
+<p>But these computer simulations are approximations of how the real world works. They gloss over numerous challenges. Like the fact that aircraft capable of carrying the necessary loads to the necessary altitudes don’t exist. Or that we don’t know for sure how to release material so that most of it turns into tiny reflective aerosols instead of, say, clumping together and falling out of the sky. Or even what specific substance we would want to load onto an aircraft, given open questions about safety, cost, and effectiveness.&nbsp;</p>
+
+
+
+<p>Amid these compounding unknowns, more and more research on solar geoengineering is moving beyond computer simulations, delving into the detailed design and practical engineering work that would be needed before we could carry out a campaign to dial down temperatures. The tasks required range from inventing high-altitude aircraft to mastering the precise chemistry and delivery mechanisms for dispersing materials to building out the monitoring infrastructure that we’ll need in order to know if any of it actually works.</p>
+
+
+
+<p>The question of whether we should geoengineer the planet has no clear-cut answer. It might save millions of lives by reducing the dangers of catastrophic heat waves, floods, droughts, and famines. But many fear it’s too dangerous to even consider, much less seriously study, arguing that we can’t possibly predict the spiraling consequences of manipulating such large, complex, interconnected planetary systems.&nbsp;</p>
+
+
+
+<p>Critics argue that the building momentum in this phase of research will make it ever more likely that someone, somewhere in the world, will eventually pull the trigger on geoengineering, no matter the remaining unknowns or the dangers for certain parts of the world. &nbsp;</p>
+
+
+
+<p>“I do think it’s very dangerous because of what we know about science and technology,” says Jennie Stephens, a professor of climate justice at Maynooth University in Ireland. “The more investment that’s made, the further the advances, the more likely it is that it will be deployed.”</p>
+
+
+
+<p>But proponents of this practical research argue that playing out <em>how </em>we’d mount a solar geoengineering program will improve our understanding of the potential benefits and risks, helping to ensure that if anyone does try to tweak the climate, they might at least do so in an informed and potentially safer way.</p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image alignleft size-large is-resized"><img loading="lazy" decoding="async" width="1494" height="1931" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/David-Keith-1.jpg?w=1494" alt="David Keith" class="wp-image-1138867" style="width:auto;height:400px" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/David-Keith-1.jpg 1494w, https://wp.technologyreview.com/wp-content/uploads/2026/06/David-Keith-1.jpg?resize=232,300 232w, https://wp.technologyreview.com/wp-content/uploads/2026/06/David-Keith-1.jpg?resize=768,993 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/David-Keith-1.jpg?resize=1188,1536 1188w" sizes="auto, (max-width: 1494px) 100vw, 1494px" /><figcaption class="wp-element-caption">The Climate Systems Engineering Initiative (CSEi) at the University of Chicago formally launched in 2024 under the leadership of the prominent geoengineering researcher David Keith.</figcaption><div class="image-credit">MIT TECHNOLOGY REVIEW | JUSTIN SAGLIO</div>
+</figure>
+</div>
+
+
+<p>It’s still very much a niche field. Much of the work now underway is happening at the Climate Systems Engineering Initiative (CSEi) at the University of Chicago, which formally launched in 2024 under the leadership of the prominent geoengineering researcher David Keith.&nbsp;</p>
+
+
+
+<p>Franke, a professional engineer before earning his doctorate in geosciences, is overseeing a series of overlapping research projects and collaborations aimed at resolving many of the engineering uncertainties. That includes working out the designs now on his desk—renderings of the type of aircraft that could be used in the initial phase of a geoengineering program.&nbsp;</p>
+
+
+
+<p>Franke argues that more computer simulations are simply not going to answer the big remaining questions in the field, including the most compelling one: the “boogeyman” of what could go wrong.&nbsp;</p>
+
+
+
+<p>“I’m kind of personally skeptical that additional model development or more simulations are going to satisfactorily resolve those things,” he says. “And so I’m not really that interested in turning the crank on more models.”</p>
+
+
+
+<p>For Franke, it’s time for the next step: “We’re interested in seeing how you’d actually do this thing if you wanted to do it.”</p>
+
+
+
+<h3 class="wp-block-heading">What we don’t know</h3>
+
+
+
+<p>Solar geoengineering is often portrayed as a relatively cheap and easy fix for climate change. But as researchers take a harder look at the nuts and bolts, they’re finding considerable uncertainties, missing tools, and unbuilt infrastructure.</p>
+
+
+
+<p>None of that may be a showstopper, but we’ll need time and money to develop the components necessary to implement even the early stages of a solar geoengineering program. What this research is about, at its core, is not actually launching something, but figuring out what it would take to do so.&nbsp;</p>
+
+
+
+<p>A young San Francisco nonprofit, Reflective, recently worked with scientists in the field to figure out just how much we still don’t know.</p>
+
+
+
+<p>The process began by outlining what the organization, which pools money from donors to fund geoengineering studies, describes as a “<a href="https://uncertainties.reflective.org/methodology">well-managed, moderate</a>” scenario: In 2035, some nation or group of nations begins a small-scale geoengineering deployment, spraying an equal amount of sulfur dioxide or hydrogen sulfide—gases that should convert into reflective aerosols in the stratosphere—near both the North and South Poles. The initial program would release enough material to reduce temperatures by about 0.1 °C, shaving off a fraction of the roughly 1.4&nbsp;°C of worldwide warming that’s occurred since the start of the industrial era.</p>
+
+
+
+
+
+<p>The poles figure prominently in this and other early-stage geoengineering scenarios, for a simple reason: The stratosphere starts as low as seven kilometers there—as opposed to around 18 to 20 kilometers at the equator. That makes it easier to reach, enabling existing aircraft, with some modifications, to carry sizable payloads up there. </p>
+
+
+
+<p>The wrinkle is that the cooling effect would be more pronounced in the northernmost and southernmost latitudes. That’s because, among other complicated mechanisms, higher temperatures in the tropical stratosphere would mostly prevent aerosols released around the poles from drifting toward the equator. So deploying geoengineering in those areas would likely have milder effects on the hotter and poorer nations around the tropics, which are also some of the areas most vulnerable to climate change.</p>
+
+
+
+<p>To cool the world evenly—and fairly—you’d eventually want to add flights closer to the equator. Over the following decade or so, under Reflective’s scenario, the program would scale up, shift to novel aircraft flying above the subtropics, and release enough material to achieve global cooling of 0.5 °C.&nbsp;</p>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p>The question the researchers then examined was: If we wanted to carry out such a scenario, what would we still need to do to pull it off?&nbsp;</p>
+
+
+
+<p>Quite a bit, it turns out. Earlier this year, Reflective published its <a href="https://uncertainties.reflective.org/">SAI Uncertainty Database</a> (SAI stands for “stratospheric aerosol injection”), highlighting a variety of scientific unknowns and six engineering obstacles.</p>
+</div>
+
+
+
+<p>Among them: sorting out how hard or expensive it would be to retrofit existing aircraft to carry out the early stages of the project. Deploying at the poles could also require <a href="https://uncertainties.reflective.org/uncertainty/rec9b33DmtLrn6rPF">constructing new airports</a>, establishing new shipping lanes or railways to transport supplies, and building facilities that could process raw materials—by, for example, combusting elemental sulfur to produce sulfur dioxide.</p>
+
+
+
+<p>We would also need to build more instruments and send them up to the stratosphere aboard balloons, drones, or other aircraft to observe the baseline chemistry, reflectivity, and distribution of compounds there—and to track what changed once new materials were released.</p>
+
+
+
+<p>Finally, the main satellites that observe the stratosphere from space are set to go out of commission in the coming years, creating the risk of an “imminent data desert,” as a <a href="https://journals.ametsoc.org/view/journals/bams/106/3/BAMS-D-23-0281.1.xml">2025 paper</a> in the <em>Bulletin of the American Meteorological Society</em> warned. Several new instruments are in development or available for launch, but there could be a gap in observations at a point where we’d want to have a clear picture of the baseline conditions, Reflective notes.</p>
+
+
+
+<p>Dakota Gruener, the chief executive officer of the nonprofit, stresses that the organization isn’t advocating the use of solar geoengineering. But she says it’s important for the field to begin addressing engineering uncertainties now because it stress-tests the assumptions in climate models. It helps us determine whether the scenarios explored in silico are feasible in the real world.</p>
+
+
+
+<p>It’s also important to do this, she says, because it may take a long time to resolve all these unknowns while the climate grows steadily warmer. “If we aren’t putting adequate attention to them now, we might be caught flat-footed,” Gruener told <em>MIT Technology Review</em>.</p>
+
+
+
+<p>A <a href="https://journals.ametsoc.org/view/journals/bams/106/3/BAMS-D-23-0281.1.xml">2024 analysis</a> in the journal <em>Earth’s Future</em> highlighted just how expensive and time-consuming it might be to develop the aircraft and infrastructure required for an initial deployment. The study explored what it would take for a geoengineering program around the poles, capable of reducing temperatures by 2 °C in the northernmost and southernmost parts of the planet, to be up and running by 2040. The conclusion: It could require at least a decade of work and a $35 billion investment.&nbsp;</p>
+
+
+
+<p>Wake Smith, a research fellow at Harvard and lead author of the study, also says that researchers need to move forward with engineering studies now, because the urge to use the technology will likely grow stronger as climate change becomes increasingly catastrophic.</p>
+
+
+
+<p>“The risk I worry about is needing it before we understand it and therefore doing it badly,” he says, later adding: “The sooner we get going with it, the better decisions we’ll be able to make a few decades hence in terms of whether to do it, how to do it, when to do it.”</p>
+
+
+
+<h3 class="wp-block-heading">A novel aircraft</h3>
+
+
+
+<p>The aircraft pictured on Franke’s desk, which is still just a concept, could reach just beyond the threshold of the stratosphere above the tropics when fully loaded. A fleet of 270 of them could disperse about a million metric tons of material per year, enough to ease global surface temperatures by about 0.26 °C.&nbsp;</p>
+
+
+
+<p>The CSEi outsourced the work of designing it to <a href="https://electra.aero/board-of-directors-and-advisors/john-s-langford-iii">John Langford</a>, a well-known aeronautical engineer and entrepreneur. Langford’s company, Electra.aero, had previously collaborated with the MIT Department of Aeronautics and Astronautics to develop autonomous, <a href="https://www.youtube.com/watch?v=CyTzx9UCvyo">solar-powered aircraft</a> that could carry out extended scientific missions in the stratosphere. He is now spinning out a new business, Iris Aero, to produce those planes, which are assembled from a single, continuous wing covered in solar panels and suspended above a tiny fuselage.</p>
+
+
+
+
+
+<p>Langford expects the solar plane to find its main initial commercial applications in wildfire monitoring and forecasting. But by swapping in a different set of instruments, it could be used to monitor how materials dispersed in the stratosphere might alter conditions there, he says.</p>
+
+
+
+<p>The novel aircraft is a variation on the observational plane, with the added space and thrust necessary to carry these materials to the stratosphere and release them. It has a wider wingspan and swaps out those solar panels for a pair of Rolls-Royce AE 3007 engines.</p>
+
+
+
+<p>The aircraft would also include a detachable tank that would function something like a trailer on a semi. This would make it possible to load materials between flights and prevent any damage to the plane itself from those materials, some of which are corrosive, Langford says.&nbsp;</p>
+
+
+
+<p>He says he and his team have completed the initial designs and are now doing more detailed engineering and cost analyses. They intend to publish the findings when the effort is complete.&nbsp;</p>
+
+
+
+<p>“We’d love to build a prototype of such an airplane and feel we could do so relatively quickly,” Langford says. “But that all depends on what David’s group wants to do.”</p>
+
+
+
+<h3 class="wp-block-heading">The program</h3>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p>David Keith’s group, CSEi, is still coming together.</p>
+
+
+
+<p>The University of Chicago unveiled the research initiative in 2024 and has committed to hiring 10 additional faculty members to advance scientific understanding of various forms of geoengineering and explore the thorny questions related to policy, ethics, and governance. It had <a href="https://climate.uchicago.edu/news/dan-cziczo-leading-atmospheric-scientist-joins-uchicago/">hired</a> <a href="https://climate.uchicago.edu/people/b-b-cael/">two</a> of them as of press time.</p>
+</div>
+
+
+
+<p>The university saw an opportunity to step up as a leader in a field that wasn’t getting adequate academic attention despite its potential to address the dangers of climate change, says Michael Greenstone, a climate economist and the founding director of the university’s <a href="https://climate.uchicago.edu/">Institute for Climate and Sustainable Growth</a>.</p>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p>“Universities, as a whole, were committing academic malpractice by not investigating the technical, the social, the political, and the even kind of humanist elements of geoengineering,” Greenstone says.</p>
+
+
+
+<p>He helped recruit Keith to lead the initiative.&nbsp;</p>
+</div>
+
+
+
+<p>Keith, 62, previously spent nearly 13 years as a professor of applied physics and public policy at Harvard, where he led the establishment of the university’s Solar Geoengineering Research Program. More famously, he strove to carry out what could have been the first solar geoengineering experiment to release material in the stratosphere, known as SCoPEx. But after years of work and multiple delays, the research team finally <a href="https://www.technologyreview.com/2024/03/18/1089879/harvard-halts-its-long-planned-atmospheric-geoengineering-experiment/">scrapped the project</a> in early 2024, following mounting criticism from environmental and Indigenous groups and the eventual intervention of the Swedish government.</p>
+
+
+
+<p>Keith has long argued that researchers should seriously study geoengineering because it might substantially reduce the dangers of climate change, alleviating death, destruction, and suffering on massive scales.</p>
+
+
+
+<p>He says that the overarching goal of the Chicago initiative is to expand the field by bringing together “enough independent professors and other research professionals” to “build a community around climate engineering as a broad field of inquiry.”</p>
+
+
+
+<blockquote class="wp-block-quote alignwide is-layout-flow wp-block-quote-is-layout-flow">
+<p style="font-size:30px"><strong>“Solar geoengineering certainly has complex and potentially dangerous political consequences, but so do a host of other emerging ideas and technologies.”</strong></p>
+<cite>David Keith, geoengineering researcher</cite></blockquote>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p>“The University of Chicago was the first big university to try and build this as a field in a serious way, to make it not about one person,” he tells me. “It’s a giant commitment.”</p>
+
+
+
+<p>Keith himself has become a divisive figure, the face of geoengineering to some. He says he now wants to help build a larger, sustainable research program that will outlive his involvement. He told the administrators that he shouldn’t run the program for more than five years.</p>
+
+
+
+<p>“It’s important to have a generational handover,” he says, adding: “I think it’s really important that this not be ‘the David Keith Show.’”</p>
+</div>
+
+
+
+<p>The CSEi researchers are now exploring nearly every engineering challenge that Reflective highlighted in its analysis. In addition to the work on novel aircraft and in situ observations, the group is designing small “cube” satellites with optical sensors optimized for observing the stratosphere. It is also studying which materials might prove most practical to ship to the stratosphere and how best to release them.</p>
+
+
+
+<p>The goal is “producing public information which can be independently assessed, critically assessed, so policymakers can understand more about what’s possible and not,” Keith says.</p>
+
+
+
+<h3 class="wp-block-heading">Normalizing a dangerous idea</h3>
+
+
+
+<p>The debate around solar geoengineering is quickly moving beyond the academic and theoretical realm. A handful of startups, some more serious than others, have begun testing technologies that could one day be used to cool the planet.&nbsp;</p>
+
+
+
+<p>Yet to critics, solar geoengineering is the peak of techno-solutionism, affixing a high-tech Band-Aid to a global crisis caused by earlier technologies instead of addressing the root cause. Further, they argue that there’s no way to deploy or govern it in a globally equitable way, because any use of it will prove more advantageous to some regions than others.&nbsp;</p>
+
+
+
+<p>Even if solar geoengineering succeeded in reducing the <em>average</em> global temperature by 1 °C or so, that would mean very different things in different regions.</p>
+
+
+
+<p>It could keep farmers prosperous and cities safe across, say, much of the US and the world’s temperate zones. But the lower temperature might be too cool for Russia to boost its agricultural productivity, while it might still be too hot for subsistence farming in northern Africa.&nbsp;</p>
+
+
+
+<p>Some studies also suggest that high levels of solar geoengineering could create new dangers in some regions, potentially altering monsoon rains, decreasing agricultural output, shifting the range of infectious diseases, and more.&nbsp;</p>
+
+
+
+<p>These complications raise a long list of thorny and divisive ethical questions. Even if solar geoengineering produced better conditions across most of the planet relative to a world with unchecked climate change, would it still be acceptable if it unleashed deadly famines or floods in a few regions? What kind of global consensus should be required to decide it’s okay to deploy it? And how should we determine where to set the planet’s temperature—and when, if ever, to shut the technology off?</p>
+
+
+
+<div class="flourish-embed flourish-table" data-src="visualisation/29299715?1184216"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+
+
+<div style="height:3em" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p>Stephens argues that the answers, like so much else in the world, will come down to wealth and power. Countries, corporations, or even wealthy individuals with the resources to deploy such a system would have every incentive to tune it for their optimal benefit, no matter what it might mean for others.&nbsp;</p>
+
+
+
+<p>“It will be certain people who have a lot of wealth and power deciding when and how, and who should benefit and who will get screwed,” she says. “That’s the fundamental reason I think any advance in this technology is so dangerous.”</p>
+
+
+
+<p>Duncan McLaren, an environmental researcher and political scientist, argues that the shift into practical engineering studies demands more oversight of the research field. &nbsp;</p>
+
+
+
+<p>For many critics of outdoor experiments like SCoPEx, he explains, the major concern wasn’t the environmental or safety risks, which were minimal; the issue was the normalization of a concept that could reduce pressures to cut greenhouse-­gas emissions.&nbsp;</p>
+
+
+
+<p>He says that any advance in research—whether it’s on paper, in the lab, or in the stratosphere—raises a similar risk: undermining progress on climate action by allowing the fossil-fuel sector and other business interests to say there’s an easier solution in development that doesn’t require overhauling our energy systems. A policy paper that the Texas Conservative Coalition Research Institute released in March <a href="https://www.txccri.org/single-post/clearing-the-air-an-analysis-of-weather-modification-old-and-new">advanced</a> this very argument, citing the far lower costs of solar geoengineering relative to the “staggering costs” of a “forced transition.”&nbsp;</p>
+
+
+
+<p>Given this so-called moral hazard risk, design and engineering work should demand the same level of scientific supervision that outdoor experiments do, including ethical review, risk assessments, and public engagement, McLaren says.</p>
+
+
+
+<p>“It ought to be more onerous,” he says. “There ought to be more barriers to researchers saying they want to do this.”</p>
+
+
+
+<h3 class="wp-block-heading">“The next ethical step”</h3>
+
+
+
+<p>Keith pushes back forcefully on that assertion, condemning as “profoundly illiberal” the idea that we should regulate open academic research posing no physical risks.&nbsp;</p>
+
+
+
+
+
+<p>“Solar geoengineering certainly has complex and potentially dangerous political consequences, but so do a host of other emerging ideas and technologies,” he said in an email. “The best chance to manage these challenges is to debate them openly and freely.”</p>
+
+
+
+<p>Keith is all for keeping solar geoengineering technology in the public domain, and he agrees that the first line of climate defense must be rapid and deep reduction of greenhouse-gas emissions. But the world has made little progress in cutting climate pollution, carbon dioxide can persist for thousands of years in the atmosphere, and the planet is heating up fast. So, he argues, <a href="https://climateengineering.uchicago.edu/">we may need to pursue other measures</a> to temper the growing threats.</p>
+
+
+
+<p>The bar for restricting research in this field should be “very high,” he says, given the potential promise of the technology.&nbsp;</p>
+
+
+
+<p>After visiting flood-devastated villages in Bangladesh, Keith underscored this point in an interview with the director of <em><a href="https://www.plancforcivilization.com/">Plan C for Civilization</a></em>, a recent documentary that profiles his work. “I think people have to take the next ethical step,” he said. “Because if you are really going to withhold access to and knowledge of a technology that could potentially save enormous numbers of lives—real lives, people we’ve met in the last few days—you’ve got to be very confident that that technology is going to be misused.”</p>
+
+
+
+<h3 class="wp-block-heading">The particles</h3>
+
+
+
+<p>Mingyi Wang, an assistant professor at the University of Chicago, leads me down the hall to a square, white lab room in the Henry Hinds Laboratory for Geophysical Sciences.</p>
+
+
+
+<p>He pulls open the doors to a gray Haier biomedical freezer just inside the entrance, revealing a transparent flow tube hanging vertically and tapering at the bottom.</p>
+
+
+
+<p>It’s a miniature stratosphere, chilled below −50 °C and filled with the same mix&nbsp; of oxygen, nitrogen, and other air molecules you’d find 20 or so kilometers above us. A series of Teflon and stainless-­steel tubes run into the vessel, allowing Wang and his team to add various gases or particles and observe how they react.</p>
+
+
+
+<p>Wang is an atmospheric scientist who studies how aerosols form, and he is now exploring what materials might be the most effective for reducing temperatures.&nbsp;</p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="3000" height="1958" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/Iris-IR-1-at-altitude.jpg?w=3000" alt="an aircraft shown from above flying over the clouds" class="wp-image-1138868" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/Iris-IR-1-at-altitude.jpg 3000w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Iris-IR-1-at-altitude.jpg?resize=300,196 300w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Iris-IR-1-at-altitude.jpg?resize=768,501 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Iris-IR-1-at-altitude.jpg?resize=1536,1002 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Iris-IR-1-at-altitude.jpg?resize=2048,1337 2048w" sizes="auto, (max-width: 3000px) 100vw, 3000px" /><figcaption class="wp-element-caption">This rendering illustrates the type of high-altitude aircraft that could one day be used to deliver Earth-cooling material into the stratosphere.</figcaption><div class="image-credit">COURTESY OF IRIS AERO CORP.</div>
+</figure>
+</div>
+
+
+<p>Most modeling experiments focusing on solar geoengineering explore the impact of adding sulfuric acid to the stratosphere, because that’s what ultimately ends up there after a volcanic blast.&nbsp;</p>
+
+
+
+<p>But it would be costly and complicated to simply haul sulfuric acid up there and release it, because it’s heavy and sticky. So Wang and his team are conducting experiments in that chilly flow tube to determine what substances, including precursors to the acid, might do the best job of producing aerosols of the ideal size for reflecting away sunlight—and how best to prevent the materials from simply clumping together with existing particles and falling out of the stratosphere.</p>
+
+
+
+<p>Wang, whom Keith refers to as a “young star,” has arrived at a novel solution to this problem, though he’s not ready to share the full details yet. He and his team are feeding the findings from their experiments into computer simulations of stratospheric plumes that they’ve developed. These, in turn, can be plugged into large-scale climate models to improve their simulation of smaller-scale effects—and thus enhance our understanding of stratospheric chemistry.</p>
+
+
+
+<p>Wang says that it’s important to do this detailed research because until now, climate models simply assumed you’d wind up with the right aerosols of the right size.&nbsp;</p>
+
+
+
+<p>“Scientifically, we may understand it reasonably well, but on the engineering perspective—do we really know how to do it right?” he asks. “That’s a big question.”&nbsp;</p>
+
+
+
+<h3 class="wp-block-heading">What’s next</h3>
+
+
+
+<p>As I began reporting on CSEi, I assumed that some of the engineering and design work would lead to new proposals for stratospheric experiments, picking up from where SCoPEx left off.&nbsp;</p>
+
+
+
+<p>Keith, though, insists he has no interest in reliving that experience, <a href="https://www.technologyreview.com/2024/04/04/1090626/the-hard-lessons-of-harvards-failed-geoengineering-experiment/">given the weight</a> the experiment took on as the focal point for a broader societal debate over solar geoengineering. He doesn’t see any of the other “practical engineering” work at the initiative leading toward field experiments either, at least at this stage.</p>
+
+
+
+<p>Much of the work, in fact, is focused on a step beyond that: exploring what it would take to start a geoengineering campaign, if a nation or group of them eventually decides to. Franke notes that we already have balloons and other aircraft that could get to the lower bounds of the stratosphere to release an experimental amount of, say, sulfur dioxide.&nbsp;</p>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p>“We’re thinking of it right now as: We’re trying to develop, we think, the tools should someone want to start doing SAI,” he says.&nbsp;</p>
+
+
+
+<p>He and Keith are quick to stress that the research group does not intend to actually build the physical hardware that would be needed to deploy solar geoengineering—not even the aircraft that Langford’s company is designing.&nbsp;</p>
+
+
+
+<p>Indeed, most of the researchers at the University of Chicago stress that they are not advocating for use of geoengineering; they’re doing the research to inform the public and policymakers about its benefits and risks.</p>
+
+
+
+<p>But after decades closely studying the topic, Keith, at least, has evolved in his thinking on this point, and his public comments reflect that.&nbsp;</p>
+
+
+
+<p>“As a scientist, I think the evidence [indicates] that early deployment—careful, hemispherically balanced, slow, monitored early deployment—would have benefits that are higher than the risks,” he says. “I think that evidence is very strong.”</p>
+
+
+
+<p>Keith adds that if there were somehow a global referendum on whether to start, he would vote yes.&nbsp;</p>
+</div>
+
+
+
+<p>“I think that this field needs to stop being so ashamed of using the ‘deployment’ word,” he says.&nbsp;</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1138743</post-id>	</item>
+	</channel>
+</rss>

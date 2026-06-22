@@ -1,0 +1,36 @@
+{
+  "source": "OpenAI News",
+  "url": "https://openai.com/news/rss.xml",
+  "category": "model_releases",
+  "scraped_at": "2026-06-22T07:28:04.772144+00:00",
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
+      "source": "OpenAI News",
+      "category": "model_releases",
+      "published_date": "2026-06-21T17:30:00+00:00",
+      "summary": "Samsung Electronics deploys ChatGPT Enterprise and Codex to employees worldwide, marking one of OpenAI’s largest enterprise AI rollouts.",
+      "full_content": "",
+      "authors": "",
+      "tags": [
+        "Company"
+      ],
+      "priority": "high",
+      "raw_entry_keys": [
+        "title",
+        "title_detail",
+        "summary",
+        "summary_detail",
+        "links",
+        "link",
+        "id",
+        "guidislink",
+        "tags",
+        "published",
+        "published_parsed"
+      ]
+    }
+  ]
+}

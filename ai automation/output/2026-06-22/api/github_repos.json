@@ -1,0 +1,187 @@
+{
+  "source": "GitHub Trending Automations",
+  "scraped_at": "2026-06-22T09:53:58.574173+00:00",
+  "item_count": 20,
+  "items": [
+    {
+      "repo_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 199454,
+      "forks": 35424,
+      "language": "Python",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "published_date": "2025-07-22T22:22:28Z"
+    },
+    {
+      "repo_name": "thedaviddias/Front-End-Checklist",
+      "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "stars": 72997,
+      "forks": 6655,
+      "language": "MDX",
+      "url": "https://github.com/thedaviddias/Front-End-Checklist",
+      "published_date": "2017-10-16T10:12:36Z"
+    },
+    {
+      "repo_name": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+      "stars": 67789,
+      "forks": 11029,
+      "language": "Python",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "published_date": "2025-06-29T15:34:15Z"
+    },
+    {
+      "repo_name": "santifer/career-ops",
+      "description": "AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing.",
+      "stars": 55136,
+      "forks": 10911,
+      "language": "JavaScript",
+      "url": "https://github.com/santifer/career-ops",
+      "published_date": "2026-04-04T18:21:18Z"
+    },
+    {
+      "repo_name": "CherryHQ/cherry-studio",
+      "description": "AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs",
+      "stars": 47646,
+      "forks": 4518,
+      "language": "TypeScript",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "published_date": "2024-05-24T01:56:26Z"
+    },
+    {
+      "repo_name": "zhayujie/CowAgent",
+      "description": "Open-source super AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-model, multi-channel. Lightweight, extensible, one-line install. (formerly chatgpt-on-wechat)",
+      "stars": 45543,
+      "forks": 10226,
+      "language": "Python",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "published_date": "2022-08-07T08:33:41Z"
+    },
+    {
+      "repo_name": "ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 45312,
+      "forks": 41746,
+      "language": "Python",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "published_date": "2026-01-10T06:43:20Z"
+    },
+    {
+      "repo_name": "siyuan-note/siyuan",
+      "description": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",
+      "stars": 44550,
+      "forks": 2844,
+      "language": "TypeScript",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "published_date": "2020-08-30T09:21:35Z"
+    },
+    {
+      "repo_name": "HKUDS/nanobot",
+      "description": "Lightweight, open-source AI agent for your tools, chats, and workflows.",
+      "stars": 44549,
+      "forks": 7866,
+      "language": "Python",
+      "url": "https://github.com/HKUDS/nanobot",
+      "published_date": "2026-02-01T07:16:15Z"
+    },
+    {
+      "repo_name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 37387,
+      "forks": 2971,
+      "language": "Python",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "published_date": "2026-02-24T02:10:24Z"
+    },
+    {
+      "repo_name": "CopilotKit/CopilotKit",
+      "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
+      "stars": 35389,
+      "forks": 4391,
+      "language": "TypeScript",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "published_date": "2023-06-19T04:08:31Z"
+    },
+    {
+      "repo_name": "hugohe3/ppt-master",
+      "description": "AI generates a real, editable PowerPoint from any document — native shapes & animations, speaker notes voiced as audio narration, and the option to follow your own .pptx template, not slide images · by Hugo He",
+      "stars": 30181,
+      "forks": 2642,
+      "language": "Python",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "published_date": "2025-12-10T06:54:33Z"
+    },
+    {
+      "repo_name": "Gitlawb/openclaude",
+      "description": "runs anywhere. uses anything",
+      "stars": 29255,
+      "forks": 8800,
+      "language": "TypeScript",
+      "url": "https://github.com/Gitlawb/openclaude",
+      "published_date": "2026-04-01T03:15:49Z"
+    },
+    {
+      "repo_name": "iOfficeAI/AionUi",
+      "description": "Free, local, open-source 24/7 Cowork app for OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI and 20+ more CLI | Customize your assistants | Star if you like it!",
+      "stars": 28625,
+      "forks": 2824,
+      "language": "TypeScript",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "published_date": "2025-08-07T10:29:51Z"
+    },
+    {
+      "repo_name": "googleworkspace/cli",
+      "description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.",
+      "stars": 27200,
+      "forks": 1430,
+      "language": "Rust",
+      "url": "https://github.com/googleworkspace/cli",
+      "published_date": "2026-03-02T19:46:06Z"
+    },
+    {
+      "repo_name": "jackwener/OpenCLI",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "stars": 24967,
+      "forks": 2489,
+      "language": "JavaScript",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "published_date": "2026-03-14T22:10:23Z"
+    },
+    {
+      "repo_name": "esengine/DeepSeek-Reasonix",
+      "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
+      "stars": 23733,
+      "forks": 1440,
+      "language": "Go",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "published_date": "2026-04-21T08:27:02Z"
+    },
+    {
+      "repo_name": "nocobase/nocobase",
+      "description": "NocoBase is an open-source AI + no-code platform for building business systems fast. Instead of generating everything from scratch, AI works on top of production-proven infrastructure and a WYSIWYG no-code interface, so you get both speed and reliability.",
+      "stars": 23034,
+      "forks": 2695,
+      "language": "TypeScript",
+      "url": "https://github.com/nocobase/nocobase",
+      "published_date": "2020-10-24T07:27:48Z"
+    },
+    {
+      "repo_name": "activepieces/activepieces",
+      "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+      "stars": 22917,
+      "forks": 3837,
+      "language": "TypeScript",
+      "url": "https://github.com/activepieces/activepieces",
+      "published_date": "2022-12-03T02:52:46Z"
+    },
+    {
+      "repo_name": "trycua/cua",
+      "description": "Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI agents that can control full desktops (macOS, Linux, Windows).",
+      "stars": 18603,
+      "forks": 1205,
+      "language": "HTML",
+      "url": "https://github.com/trycua/cua",
+      "published_date": "2025-01-31T15:02:49Z"
+    }
+  ]
+}
